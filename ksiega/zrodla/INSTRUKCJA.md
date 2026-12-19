@@ -4,7 +4,7 @@
 
 Wybierz folder z kodem marki. KMD oznacza Grupę Komodrop, STU Studio, STO Store, ACA Academy, FIL Films, COD Code, WEB Web. W każdym jest 45 plików. Logo poziome i pionowe zawiera litery zamienione na krzywe. Żaden SVG nie wymaga instalacji fontu.
 
-Poziom dobieraj według samego sygnetu. Jego siatka ma 100 jednostek. W układzie poziomym całość ma szerokość 365 jednostek, a w pionowym 220. Dla logo poziomego szerokiego na 146 px sam sygnet ma 40 px, więc wybierz M. L obowiązuje od 47 px, M od 25 do 46 px, S do 24 px.
+Poziom dobieraj według samego sygnetu. Jego siatka ma 100 jednostek. W układzie poziomym całość ma szerokość 365 jednostek, a w pionowym 220. Dla logo poziomego szerokiego na 146 px sam sygnet ma 40 px, więc wybierz M. L obowiązuje od 32 px, M od 25 do 31 px, S do 24 px. Blik jest na każdym poziomie.
 
 Pliki mają przezroczyste tło zewnętrzne. Wariant podstawowy kładź na kolorze tła marki. Wariant na jasne tło i kontur kładź na kolorze tekstu danego projektu. W wersjach jednobarwnych źrenicę tworzy wybranie, przez które widać materiał. Jasne lub ciemne podłoże dobierz zgodnie z kartą znaku. Przy produkcji nie dodawaj obrysu ani efektów. Zachowaj wokół znaku wolne pole równe 30% szerokości siatki sygnetu.
 

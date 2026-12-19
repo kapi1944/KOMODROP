@@ -10,6 +10,10 @@
 - Klucze techniczne w plikach (galezie, okoGalezi, kody KMD, STU…) zostają bez zmian, żeby nie psuć narzędzi. Wzór COD-08 „Gałęzie” dotyczy gałęzi w kodzie i zachowuje nazwę.
 - Wpisy niżej to historia i używają dawnych nazw.
 
+**Blik na każdym poziomie (decyzja właściciela)**
+- Blik jest w poziomach M i S wszystkich siedmiu znaków (210 plików), w tym samym miejscu, rozmiarze i kolorze co w L. tokens.json → geometria.poziomyPx: blik true dla L, M i S.
+- Znaki projektów w M i S są teraz identyczne z L. Znak grupy w M i S ma blik i swoje fale (M: zewnętrzne, S: jedna gruba).
+
 ## Wydanie 2027.2 · 19 grudnia 2026
 
 **Rodzina znaków**
