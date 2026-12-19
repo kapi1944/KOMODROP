@@ -1,0 +1,303 @@
+{
+  "wydanie": "2027.3",
+  "data": "2026-12-19",
+  "marka": {
+    "nazwa": "Komodrop",
+    "haslo": "Wsłuchani w Twój głos.",
+    "misja": "Pomagamy artystom przejść od pierwszej frazy do gotowego utworu i rozwijać własne umiejętności.",
+    "dlaKogo": "Dla solistów i twórców na każdym etapie. Na początek wystarczy nawet refren nagrany telefonem.",
+    "obietnica": "Wspólnie wybierzemy, co zachować w Twoim wykonaniu. Każdą zmianę usłyszysz podczas odsłuchu.",
+    "nazwaZnaczenie": "Waran z Komodo kojarzy się z czujnością, siłą i niezależnością. Drop to moment, w którym po narastającym napięciu wchodzi główny motyw utworu.",
+    "wartosci": [
+      [
+        "Przystępność",
+        "Zamiast prosić o opis techniczny, zapytaj, gdzie w refrenie przestaje być słychać słowa."
+      ],
+      [
+        "Indywidualne podejście",
+        "Ustal z wokalistą, które oddechy i niedoskonałości nadają wykonaniu charakter."
+      ],
+      [
+        "Profesjonalizm",
+        "Porównuj te same fragmenty przy wyrównanej głośności. Nazwij zmianę, którą słychać."
+      ],
+      [
+        "Pasja",
+        "Gdy artysta pokazuje ulubiony fragment, posłuchajcie go razem. Od niego zacznij pracę."
+      ]
+    ],
+    "hasla": [
+      [
+        "Proces",
+        [
+          "Od pomysłu do gotowego numeru.",
+          "Twój utwór od szkicu do premiery.",
+          "Nagraj. Zmiksuj. Wydaj.",
+          "Każdy numer zaczyna się od jednej frazy."
+        ]
+      ],
+      [
+        "Usługi",
+        [
+          "Nagrywamy. Miksujemy. Uczymy.",
+          "Wokal, produkcja, miks. W jednym studiu.",
+          "Studio dla solistów, od pierwszej frazy.",
+          "Zrobimy z tego numer."
+        ]
+      ],
+      [
+        "Artysta i brzmienie",
+        [
+          "Słyszymy więcej, niż widać.",
+          "Każdy detal słychać.",
+          "Twój głos w najlepszej wersji.",
+          "Śpiewaj. Resztą zajmiemy się razem."
+        ]
+      ],
+      [
+        "Drop i kontakt",
+        [
+          "Do dropu jeden krok.",
+          "Od szkicu do dropu.",
+          "Pierwszy krok? Wyślij szkic.",
+          "Studio nagrań w Trzebiatowie, które mówi po ludzku."
+        ]
+      ]
+    ],
+    "glos": [
+      [
+        "Zacznij od pytania",
+        "„Masz refren nagrany telefonem?”",
+        "„Damy Ci najlepsze brzmienie w mieście!”"
+      ],
+      [
+        "Wskaż moment",
+        "„Pod koniec refrenu gitary przykrywają ostatnie słowo.”",
+        "„Miksowi brakuje profesjonalnego charakteru.”"
+      ],
+      [
+        "Zaproponuj krok",
+        "„Zaśpiewaj jedną frazę. Ustawimy odsłuch pod Twój głos.”",
+        "„Zapewniamy kompleksową obsługę procesu twórczego.”"
+      ],
+      [
+        "Pisz do jednej osoby",
+        "„Podeślij szkic. Posłucham go i pomogę Ci wybrać pierwszy krok.”",
+        "„Klient powinien dostarczyć materiał poglądowy.”"
+      ]
+    ],
+    "pisownia": "W tekście ciągłym pisz „Komodrop”, całość nazywaj „Grupa Komodrop” (w odmianie: grupy Komodrop), a jej części projektami: „projekt Studio”, „projekt Web”. Pełne nazwy projektów to „Komodrop Studio”, „Komodrop Store” itd. Wersaliki KOMODROP występują tylko w logotypie. Do klienta zwracaj się na „Ty”, a zaimki „Ty”, „Twój”, „Ci” pisz wielką literą.",
+    "start": [
+      [
+        "Produkcja",
+        "Mam pomysł",
+        "Podeślij szkic i utwór, którego klimat jest Ci bliski. Ustalimy tempo, tonację i to, co ma się wydarzyć w refrenie."
+      ],
+      [
+        "Nagranie wokalu",
+        "Mam podkład",
+        "Przynieś podkład i tekst. Zaśpiewaj fragment i powiedz, czy chcesz słyszeć więcej głosu, podkładu lub pogłosu."
+      ],
+      [
+        "Miks i mastering",
+        "Mam nagrane ślady",
+        "Wyślij roboczy miks. Wskaż moment, który chcesz poprawić, i taki, który chcesz zachować. Wyeksportuj ślady od wspólnego początku."
+      ]
+    ]
+  },
+  "znak": {
+    "idea": [
+      [
+        "Oko warana",
+        "Okrąg jest wspólną częścią siedmiu znaków. W środku znajduje się kropla odchylona w lewo, w stronę godziny jedenastej."
+      ],
+      [
+        "Dźwięk",
+        "Po obu stronach oka biegną fale. Po lewej wewnętrzny łuk jest krótszy. Nie zamieniaj stron, nawet przy zmianie kierunku układu."
+      ],
+      [
+        "Waran w słuchawkach",
+        "Postać z pierwszej księgi jest maskotką. Może pojawiać się na naklejkach, gadżetach i w filmach. Nigdy nie zastępuje logo."
+      ]
+    ],
+    "zakazy": [
+      "Nie obracaj ani nie odbijaj znaku.",
+      "Nie rozciągaj go i nie zmieniaj proporcji.",
+      "Nie dodawaj cienia, gradientu ani obrysu.",
+      "Nie przestawiaj bliku ani nie obracaj go razem ze źrenicą.",
+      "Nie zamieniaj stron fal.",
+      "Do prac liniowych używaj wyłącznie gotowego wariantu konturowego."
+    ],
+    "bledy": [
+      "Brak ramy",
+      "Zbyt bliska ramka",
+      "Powielony znak",
+      "Linia przez znak"
+    ]
+  },
+  "galezie": {
+    "KMD": {
+      "rama": "Fale dźwięku",
+      "opis": "Dwie pary fal otaczają oko warana. Krótsza fala po lewej nadaje całości kierunek.",
+      "wymiar": "Wewnątrz r 38,5 / L ±21° / P ±27°",
+      "S": "Jedna fala na stronę",
+      "zakres": "Cała grupa: studio i wszystkie projekty",
+      "przyklad": "„Od czego zaczynamy? Opowiedz mi o utworze.”",
+      "przycisk": "Poznaj Studio",
+      "subdomena": "komodrop.pl",
+      "status": "grupa"
+    },
+    "STU": {
+      "rama": "Słuchawki",
+      "opis": "Pałąk i duże nauszniki obejmują oko w pierścieniu na stopce. Studio jest rysowane zielenią swojej palety.",
+      "wymiar": "Oko r 22,3 w pierścieniu / środek 50 · 56 j.",
+      "S": "Ten sam rysunek, bez bliku",
+      "zakres": "Nagrania, produkcja, miks i mastering",
+      "przyklad": "„Podeślij refren. Który moment w Twoim wykonaniu chcesz zachować?”",
+      "przycisk": "Opowiedz o utworze",
+      "subdomena": "studio.komodrop.pl",
+      "status": "działa"
+    },
+    "STO": {
+      "rama": "Torba",
+      "opis": "Pełne pole torby z wyciętym uchwytem U zakończonym kropkami. Oko jest w negatywie: ciemna tęczówka w polu, źrenica w kolorze torby.",
+      "wymiar": "Pole 98 × 93 j. / oko r 18,7",
+      "S": "Ten sam rysunek, bez bliku",
+      "zakres": "Akcesoria, gadżety i produkty cyfrowe",
+      "przyklad": "„Co zabierasz na sesję? Sprawdź, co zmieści się w torbie i gdzie schowasz przewody.”",
+      "przycisk": "Zobacz zestaw",
+      "subdomena": "",
+      "status": "w planach"
+    },
+    "ACA": {
+      "rama": "Biret",
+      "opis": "Płyta biretu z chwostem po lewej, korpus z okiem i rondo pod spodem. Oko jest w negatywie.",
+      "wymiar": "Biret 98 j. / oko r 16,8",
+      "S": "Ten sam rysunek, bez bliku",
+      "zakres": "Kursy wideo, ćwiczenia i mentoring",
+      "przyklad": "„Nagraj tę samą frazę z dwóch odległości od mikrofonu. Jak zmieniła się barwa głosu?”",
+      "przycisk": "Zacznij ćwiczenie",
+      "subdomena": "",
+      "status": "w planach"
+    },
+    "FIL": {
+      "rama": "Klatka filmu",
+      "opis": "Pełna klatka z czterema otworami perforacji po każdej stronie. Oko w negatywie wypełnia środek kadru.",
+      "wymiar": "Klatka 98 × 79 j. / oko r 28,9",
+      "S": "Ten sam rysunek, bez bliku",
+      "zakres": "Teledyski, zapowiedzi i montaż",
+      "przyklad": "„Które ujęcie otworzy zapowiedź? Wybierz fragment, w którym wchodzi refren.”",
+      "przycisk": "Obejrzyj fragment",
+      "subdomena": "",
+      "status": "w planach"
+    },
+    "COD": {
+      "rama": "Klamry",
+      "opis": "Dwie klamry obejmują oko tak, jak w kodzie obejmują blok instrukcji.",
+      "wymiar": "Klamry 98 × 82 j. / oko r 27,7",
+      "S": "Ten sam rysunek, bez bliku",
+      "zakres": "Aplikacje i automatyzacja dla twórców",
+      "przyklad": "„Co powtarzasz przy każdym wydaniu? Opisz jedną czynność i pokaż oczekiwany wynik.”",
+      "przycisk": "Pokaż podgląd",
+      "subdomena": "",
+      "status": "w planach"
+    },
+    "WEB": {
+      "rama": "Okno przeglądarki",
+      "opis": "Okno z paskiem i przyciskami _ □ ×. Oko w lewej części okna, kursor wskazuje je z prawej.",
+      "wymiar": "Okno 98 × 97 j. / oko r 24",
+      "S": "Ten sam rysunek, bez bliku",
+      "zakres": "Strony premierowe dla artystów",
+      "przyklad": "„Dokąd zaprosisz słuchacza po premierze? Zbierz odsłuch, odnośniki i kontakt na jednej stronie.”",
+      "przycisk": "Zaplanuj stronę",
+      "subdomena": "",
+      "status": "w planach"
+    }
+  },
+  "kolejnosc": "Studio działa. Pozostałe projekty to kolejne etapy rozwoju grupy Komodrop: Store i Academy, następnie Films, Code i Web. Dostępność oferty potwierdza właściciel.",
+  "wzory": {
+    "zasady": [
+      [
+        "Powtarzanie",
+        "Łącz kwadraty bez odstępów, obrotu i odbicia. Krawędzią kafelka jest obszar strony SVG. W każdym powtórzeniu jeden element ma kolor akcentu."
+      ],
+      [
+        "Kolor",
+        "Wariant A ma ciemne tło, B jasne, C tło w kolorze akcentu. Każdy wariant ma trzy kolory łącznie z tłem. Warianty kolorystyczne nie są nowymi motywami."
+      ],
+      [
+        "Druk",
+        "Po przeskalowaniu sprawdź, czy każda linia ma co najmniej 0,5 mm. Przed produkcją dopasuj liczbę powtórzeń do wykrojnika i wykonaj próbę 1:1."
+      ],
+      [
+        "Haft",
+        "Zacznij od uproszczonego pliku „haft” o boku 120 mm. Detale i prześwity mają minimum 1,5 mm. Ścieg, gęstość i podkład dobiera wykonawca po próbie na tkaninie."
+      ],
+      [
+        "Grawer",
+        "Akcent zastąp wybraniem. Kolor zamienia się w różnicę głębokości."
+      ],
+      [
+        "Tekst i logo",
+        "Pod napisem i znakiem zawsze zostaw gładkie pole. Nie kładź tekstu bezpośrednio na wzorze."
+      ]
+    ],
+    "wybor": {
+      "KMD": [
+        "KMD-01",
+        "KMD-02",
+        "KMD-06"
+      ],
+      "STU": [
+        "STU-01",
+        "STU-03",
+        "STU-08"
+      ],
+      "STO": [
+        "STO-04",
+        "STO-05",
+        "STO-03"
+      ],
+      "ACA": [
+        "ACA-02",
+        "ACA-06",
+        "ACA-09"
+      ],
+      "FIL": [
+        "FIL-01",
+        "FIL-02",
+        "FIL-04"
+      ],
+      "COD": [
+        "COD-01",
+        "COD-02",
+        "COD-06"
+      ],
+      "WEB": [
+        "WEB-01",
+        "WEB-02",
+        "WEB-07"
+      ]
+    }
+  },
+  "ruch": {
+    "kroki": [
+      [
+        "0 ms",
+        "Oko",
+        "Na pierwszym dźwięku pokaż oko z nieruchomym blikiem."
+      ],
+      [
+        "120 ms",
+        "Fale",
+        "Wprowadź łuki od środka na zewnątrz. Zachowaj ich asymetrię."
+      ],
+      [
+        "480 ms",
+        "Pełny znak",
+        "Zakończ ruch. Zostaw znak w miejscu, żeby odbiorca zdążył go rozpoznać."
+      ]
+    ],
+    "zasady": "Nie obracaj oka ani źrenicy. Dźwięk włączaj dopiero po kliknięciu. Sprawdź odsłuch w mono. Dodaj napisy i opis zmiany brzmienia. Przy ograniczonym ruchu pokaż od razu ostatnią klatkę."
+  }
+}

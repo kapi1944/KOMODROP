@@ -1,0 +1,64 @@
+# Komodrop · rejestr zmian
+
+## Wydanie 2027.3 · 19 grudnia 2026
+
+**Nazewnictwo (decyzja właściciela)**
+- Poziom I to „Grupa Komodrop” (w odmianie: grupy Komodrop). Zastępuje „markę główną”.
+- Poziom II to „projekty”: projekt Studio, projekt Store, projekt Academy, projekt Films, projekt Code, projekt Web. Zastępuje „gałęzie” i „specjalizacje”.
+- Pełne nazwy projektów się nie zmieniają: Komodrop Studio, Komodrop Store itd. Logotypy i pliki znaków bez zmian.
+- Księga ma tytuł „Księga marki grupy Komodrop” i jest podstroną komodrop.pl/ksiega/.
+- Klucze techniczne w plikach (galezie, okoGalezi, kody KMD, STU…) zostają bez zmian, żeby nie psuć narzędzi. Wzór COD-08 „Gałęzie” dotyczy gałęzi w kodzie i zachowuje nazwę.
+- Wpisy niżej to historia i używają dawnych nazw.
+
+## Wydanie 2027.2 · 19 grudnia 2026
+
+**Rodzina znaków**
+- Znaki gałęzi STU, STO, ACA, FIL, COD i WEB pochodzą z projektu GPT z 19.12.2026. Rysunek, proporcje i kolory zostały wiernie zwektoryzowane (narzedzia/gpt/trace.py), w tym pierścień wokół oka w Studio i zielony kolor Studio (drugi akcent #859C60, także w podpisie STUDIO).
+- Zmieniona jest tylko źrenica. W projekcie była pionową kroplą bez bliku, teraz ma kształt wzorca 1.3: kropla obrócona o −30°, skalowana do tęczówki z projektu, z blikiem w L.
+- Położenie i promień oka każdej gałęzi zapisano w tokens.json → geometria.okoGalezi.
+- Store, Academy i Films mają oko w negatywie: ciemna tęczówka, źrenica w kolorze ramy, ciemny blik.
+- Projekt GPT istnieje tylko jako rysunek jednego rozmiaru, więc poziomy M i S gałęzi to ten sam rysunek bez bliku.
+
+**Blik**
+- Blik jest zawsze jasny albo ciemny. W wariantach jasne-tlo miał kolor akcentu (np. złoty), teraz ma kolor tła gałęzi (12 plików: KMD, STU, COD, WEB).
+
+**Progi poziomów**
+- L od 32 px: dwie fale na stronę i blik (wcześniej od 47 px).
+- M 25–31 px: tylko fale zewnętrzne (r 47, ±47°), bez bliku (wcześniej 25–46 px z dwiema falami).
+- S do 24 px: bez zmian, jedna gruba fala na stronę.
+
+## Wydanie 2027.1 · 19 grudnia 2026
+
+**Jedno źródło prawdy**
+- Księga ma wersję WWW (index.html, katalog.html) generowaną z tego pakietu. Liczby, kolory, kontrasty, nazwy plików i treści pochodzą z tokens.json, tresci.json i plików CSV.
+- Nowy plik tresci.json: misja, wartości, hasła, głos marki, opisy gałęzi, zasady wzorów i ruchu.
+- Generator sprawdza, czy geometria źrenicy w tokens.json zgadza się z plikiem KMD-L-sygnet-podstawowy.svg.
+
+**Mikrowzory (z dodatku „Ukryte w detalu”)**
+- Folder mikrowzory/: 6 plików KMD-L-sygnet-mikrowzor-*.svg. Siatka 0 0 100 100 jak w pozostałych znakach (było -6 -6 112 112). Każdy plik ma tytuł dla czytników ekranu.
+- Mikrodruk: żywy tekst z odwołaniem do fontu DM Mono zamieniono na krzywe. Bez tego drukarnia bez fontu podstawiłaby inny krój.
+- Progi przeliczone z elementów zmierzonych w plikach (tokens.json → mikrowzory):
+  - Mikrodruk hasła: grubość kreski liter to 0,077 j., a nie wysokość wiersza. Minimum w offsecie 130 mm zamiast 31 mm.
+  - Raster światła: decyduje prześwit 0,21 j. między największymi kropkami, a nie najmniejsza kropka. Minimum 48 mm zamiast 28 mm.
+  - Deszcz źrenic 15 mm (zaokrąglenie w górę z 14,1 mm).
+- Kolor faktury #C4922C dopisany do palety marki głównej (rola „faktura”) i do druk.csv. W druku realizuj go lakierem UV, tłoczeniem lub grawerem.
+- Bez mikrowzoru: haft, sitodruk na tkaninie, tampodruk, poziomy M i S, favicon i awatar.
+
+**Produkcja**
+- tokens.json → produkcja.minimum: jedna tabela minimów według techniki (0,1 / 0,3 / 0,5 / 1,5 mm, 1,5 px). Wcześniej INSTRUKCJA podawała 0,5 mm dla każdej linii w druku, a dodatek 0,3 mm dla sitodruku na tkaninie. Teraz tkaniny 0,5 mm, sitodruk płaski 0,3 mm. Wartość dotyczy elementu i prześwitu.
+
+**Kolor i druk**
+- druk.csv: nowa kolumna „Dopasowanie” (bliski ΔE ≤ 5, przybliżony 5–10, słaby > 10) i informacja o barwach z tym samym numerem Pantone (419 PC, Black 3 PC, Black 6 PC, 1817 PC, 528 PC).
+- tokens.json → dostepnosc: kolor „linia” (2,3–3,2 : 1 na tle) tylko do ozdobnych podziałów. Obrysy pól i ikony informacyjne rysuj kolorem „drugi akcent”.
+
+**PDF**
+- Księga 2027 i Katalog 84: uzupełniony temat, słowa kluczowe i język dokumentu (pl-PL) w metadanych.
+- Znane w PDF Księgi 2027 (strony 9, 13–23): etykieta kąta −30° przykrywa opis osi „40” siatki. Wersja WWW ma poprawioną siatkę.
+
+**Archiwum, nie używać do nowych prac**
+- Księga 2027 MASTER (wzorzec oka 1.2, logotyp z Jost Bold).
+- Atlas 66 (kolory pośrednie spoza palet; kody motywów przeszły do Katalogu 84 bez zmian).
+- Księga PRO 16:9 (prezentacja robocza).
+
+## Wydanie 2027
+Pierwsze pełne wydanie: wzorzec oka 1.3, 7 znaków × 45 plików, 84 wzory × 4 pliki, tokens.json, indeks.csv, kontrast.csv, druk.csv.
