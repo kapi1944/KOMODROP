@@ -14,6 +14,15 @@
 - Blik jest w poziomach M i S wszystkich siedmiu znaków (210 plików), w tym samym miejscu, rozmiarze i kolorze co w L. tokens.json → geometria.poziomyPx: blik true dla L, M i S.
 - Znaki projektów w M i S są teraz identyczne z L. Znak grupy w M i S ma blik i swoje fale (M: zewnętrzne, S: jedna gruba).
 
+**Films w odwróconych kolorach (decyzja właściciela)**
+- Znak Films jest krwistoczerwony (#4D0000) na kremowym tle (#FFF4EA). Nowe role palety: tło #FFF4EA, powierzchnia #FFE4D7, linia #DF8574, drugi akcent #9C3835, tekst #6A171B, akcent #4D0000. Barwy są te same co wcześniej, zmieniły się tylko role (druk.csv, kontrast.csv).
+- Przycisk Films na stronach: pole #4D0000, napis #FFF4EA. Wzory Films bez zmian.
+
+**Blik w najjaśniejszym kolorze palety (decyzja właściciela)**
+- Blik ma najjaśniejszy kolor palety projektu, nigdy czystą biel: tokens.json → marki.*.kolory.blik. Dotyczy wariantów podstawowych; w Studio, Store, Academy i Films blik był dotąd ciemny.
+- Wyjątek: wariant jasne-tlo z jasną źrenicą (Komodrop, Code, Web) zachowuje ciemny blik, bo jasny zniknąłby na źrenicy. Warianty mono i kontur są jednobarwne.
+- ramy_gpt.py rysuje blik na każdym poziomie i bierze kolor z kolory.blik.
+
 ## Wydanie 2027.2 · 19 grudnia 2026
 
 **Rodzina znaków**

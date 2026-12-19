@@ -26,12 +26,12 @@ Academy;Stal;Linia;#3B618A;59;97;138;90;67;25;8;534 PC;5,9;do weryfikacji na wyd
 Academy;Błękit łupkowy;Drugi akcent;#7297BD;114;151;189;60;35;12;0;652 PC;3,7;do weryfikacji na wydruku próbnym;bliski
 Academy;Papier;Tekst;#EAF4FF;234;244;255;6;2;0;0;649 PC;3,9;do weryfikacji na wydruku próbnym;bliski
 Academy;Błękit;Akcent;#9ED4FF;158;212;255;34;6;0;0;543 PC;6,3;do weryfikacji na wydruku próbnym;przybliżony
-Films;Ciemna czerwień;Tło;#4D0000;77;0;0;53;79;71;78;1817 PC;16,0;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Films Bordo";słaby, dobierz z wzornika
-Films;Bordo;Powierzchnia;#6A171B;106;23;27;36;96;89;58;1817 PC;8,7;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Films Ciemna czerwień";przybliżony
-Films;Cegła;Linia;#9C3835;156;56;53;26;97;98;23;188 PC;4,4;do weryfikacji na wydruku próbnym;bliski
-Films;Koral;Drugi akcent;#DF8574;223;133;116;9;60;55;0;7419 PC;7,5;do weryfikacji na wydruku próbnym;przybliżony
-Films;Jasny róż;Tekst;#FFE4D7;255;228;215;0;12;13;0;489 PC;3,2;do weryfikacji na wydruku próbnym;bliski
-Films;Krem;Akcent;#FFF4EA;255;244;234;0;4;7;0;705 PC;4,2;do weryfikacji na wydruku próbnym;bliski
+Films;Krem;Tło;#FFF4EA;255;244;234;0;4;7;0;705 PC;4,2;do weryfikacji na wydruku próbnym;bliski
+Films;Jasny róż;Powierzchnia;#FFE4D7;255;228;215;0;12;13;0;489 PC;3,2;do weryfikacji na wydruku próbnym;bliski
+Films;Koral;Linia;#DF8574;223;133;116;9;60;55;0;7419 PC;7,5;do weryfikacji na wydruku próbnym;przybliżony
+Films;Cegła;Drugi akcent;#9C3835;156;56;53;26;97;98;23;188 PC;4,4;do weryfikacji na wydruku próbnym;bliski
+Films;Bordo;Tekst;#6A171B;106;23;27;36;96;89;58;1817 PC;8,7;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Films Ciemna czerwień";przybliżony
+Films;Ciemna czerwień;Akcent;#4D0000;77;0;0;53;79;71;78;1817 PC;16,0;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Films Bordo";słaby, dobierz z wzornika
 Code;Grafit;Tło;#202327;32;35;39;78;68;63;86;Black 6 PC;7,0;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Academy Granat";przybliżony
 Code;Węgiel;Powierzchnia;#35393F;53;57;63;79;70;57;65;433 PC;2,8;do weryfikacji na wydruku próbnym;bliski
 Code;Krzemień;Linia;#605F5B;96;95;91;61;55;59;31;Black 7 PC;2,7;do weryfikacji na wydruku próbnym;bliski
