@@ -1,5 +1,14 @@
 # Komodrop · rejestr zmian
 
+## Wydanie 2027.4 · 20 grudnia 2026
+
+**Nazwy projektów (decyzja właściciela)**
+- Projekt Web nazywa się teraz **Webs** (Komodrop Webs). Pozostałe nazwy zostają: Studio, Store, Academy, Films, Code.
+- Napis WEBS w logo poziomym i pionowym (poziomy L, M, S, wszystkie warianty) złożono krojem Bricolage Grotesque (optyczny rozmiar 12), tym samym stopniem i światłem co dawny napis WEB; litery W, E, B są w tym samym miejscu. W logo pionowym napis jest wyśrodkowany. Sygnety bez zmian.
+- Kod WEB w nazwach plików i kluczach (tokens.json, wzory WEB-01…) zostaje bez zmian.
+- Films obejmuje wszystkie realizacje filmowe, nie tylko teledyski: zakres „Realizacje filmowe, teledyski i montaż”.
+- PDF-y Księgi 2027 i Katalogu 84 mają jeszcze dawne nazwy.
+
 ## Wydanie 2027.3 · 19 grudnia 2026
 
 **Nazewnictwo (decyzja właściciela)**

@@ -38,10 +38,10 @@ Code;Krzemień;Linia;#605F5B;96;95;91;61;55;59;31;Black 7 PC;2,7;do weryfikacji 
 Code;Kamień;Drugi akcent;#A19A90;161;154;144;40;36;43;2;Warm Gray 8 PC;2,2;do weryfikacji na wydruku próbnym;bliski
 Code;Pergamin;Tekst;#FFF3E4;255;243;228;0;4;9;0;7506 PC;4,2;do weryfikacji na wydruku próbnym;bliski
 Code;Pomarańcz;Akcent;#FF8A28;255;138;40;0;58;100;0;Orange 021 PC;8,6;do weryfikacji na wydruku próbnym;przybliżony
-Web;Śliwka;Tło;#291D41;41;29;65;83;83;45;73;276 PC;9,5;do weryfikacji na wydruku próbnym;przybliżony
-Web;Bakłażan;Powierzchnia;#3F2B61;63;43;97;91;100;26;34;2695 PC;3,3;do weryfikacji na wydruku próbnym;bliski
-Web;Wrzos;Linia;#6D5392;109;83;146;71;84;11;1;668 PC;10,5;do weryfikacji na wydruku próbnym;słaby, dobierz z wzornika
-Web;Lawenda;Drugi akcent;#9980BD;153;128;189;44;56;0;0;528 PC;3,2;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Web Fiolet";bliski
-Web;Biel liliowa;Tekst;#F7F0FF;247;240;255;2;5;0;0;7436 PC;3,7;do weryfikacji na wydruku próbnym;bliski
-Web;Fiolet;Akcent;#C4A1FF;196;161;255;28;39;0;0;528 PC;22,3;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Web Lawenda";słaby, dobierz z wzornika
+Webs;Śliwka;Tło;#291D41;41;29;65;83;83;45;73;276 PC;9,5;do weryfikacji na wydruku próbnym;przybliżony
+Webs;Bakłażan;Powierzchnia;#3F2B61;63;43;97;91;100;26;34;2695 PC;3,3;do weryfikacji na wydruku próbnym;bliski
+Webs;Wrzos;Linia;#6D5392;109;83;146;71;84;11;1;668 PC;10,5;do weryfikacji na wydruku próbnym;słaby, dobierz z wzornika
+Webs;Lawenda;Drugi akcent;#9980BD;153;128;189;44;56;0;0;528 PC;3,2;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Webs Fiolet";bliski
+Webs;Biel liliowa;Tekst;#F7F0FF;247;240;255;2;5;0;0;7436 PC;3,7;do weryfikacji na wydruku próbnym;bliski
+Webs;Fiolet;Akcent;#C4A1FF;196;161;255;28;39;0;0;528 PC;22,3;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Webs Lawenda";słaby, dobierz z wzornika
 Komodrop;Złoto faktury;Mikrowzór;#C4922C;196;146;44;;;;;;;"w druku realizuj lakierem UV, tłoczeniem lub grawerem; drugą farbę dobierz po próbie";tylko ekran
