@@ -2,7 +2,7 @@
 
 ## Znaki
 
-Wybierz folder z kodem marki. KMD oznacza Grupę Komodrop, STU Studio, STO Store, ACA Academy, FIL Films, COD Code, WEB Web. W każdym jest 45 plików. Logo poziome i pionowe zawiera litery zamienione na krzywe. Żaden SVG nie wymaga instalacji fontu.
+Wybierz folder z kodem marki. KMD oznacza Grupę Komodrop, STU Studio, STO Store, ACA Academy, FIL Films, COD Code, WEB Webs. W każdym jest 45 plików. Logo poziome i pionowe zawiera litery zamienione na krzywe. Żaden SVG nie wymaga instalacji fontu.
 
 Poziom dobieraj według samego sygnetu. Jego siatka ma 100 jednostek. W układzie poziomym całość ma szerokość 365 jednostek, a w pionowym 220. Dla logo poziomego szerokiego na 146 px sam sygnet ma 40 px, więc wybierz M. L obowiązuje od 32 px, M od 25 do 31 px, S do 24 px. Blik jest na każdym poziomie.
 
@@ -23,7 +23,7 @@ Pliki z końcówką „haft” mają bok 120 mm i uproszczony rysunek. Są wzorc
 - tokens.json zawiera parametry znaku, palety, typografię, przyciski, ruch, rozmiary kafelków i przybliżenia drukarskie.
 - indeks.csv łączy kody 84 motywów ze stronami katalogu. Zawiera też zastosowania i proponowaną skalę produktów.
 - kontrast.csv zawiera unikatowe pary z obu publikacji. Wzór obliczeń podaje W3C w WCAG 2.2, https://www.w3.org/TR/WCAG22/#dfn-relative-luminance oraz https://www.w3.org/TR/WCAG22/#dfn-contrast-ratio
-- druk.csv zawiera barwy wejściowe sRGB i orientacyjne odpowiedniki CMYK w profilu Artifex CMYK SWOP. Pantone PC to najmniejsza odległość CIE76 do symulacji procesowych z tabeli spotcolorpantone.tex, po przeliczeniu ich do Lab. Wyniki służą do wyboru próbek. W druku docelowym użyj profilu drukarni i fizycznego wzornika. Zwróć szczególną uwagę na ciemne tła i fiolet Web.
+- druk.csv zawiera barwy wejściowe sRGB i orientacyjne odpowiedniki CMYK w profilu Artifex CMYK SWOP. Pantone PC to najmniejsza odległość CIE76 do symulacji procesowych z tabeli spotcolorpantone.tex, po przeliczeniu ich do Lab. Wyniki służą do wyboru próbek. W druku docelowym użyj profilu drukarni i fizycznego wzornika. Zwróć szczególną uwagę na ciemne tła i fiolet Webs.
 - Pliki CSV mają kodowanie UTF-8 i separator średnikowy. Układ tabel pokazuje kolejność wartości.
 
 ## Kroje
