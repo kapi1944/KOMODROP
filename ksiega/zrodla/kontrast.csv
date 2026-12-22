@@ -21,11 +21,6 @@
 #071630;#9ED4FF;napis, pole, tekst, wzór, znak;11,41;4,5;spełnia
 #142D50;#9ED4FF;wzór;8,75;3;spełnia
 #3B618A;#EAF4FF;wzór;5,79;3;spełnia
-#4D0000;#DF8574;wzór;5,89;3;spełnia
-#4D0000;#FFE4D7;pole, tekst, wzór, znak;13,17;4,5;spełnia
-#4D0000;#FFF4EA;napis, pole, znak, wzór;14,73;4,5;spełnia
-#6A171B;#FFF4EA;tekst, wzór;11,07;4,5;spełnia
-#9C3835;#FFE4D7;wzór;5,72;3;spełnia
 #202327;#A19A90;wzór;5,66;3;spełnia
 #202327;#FFF3E4;pole, tekst, wzór, znak;14,42;4,5;spełnia
 #202327;#FF8A28;napis, pole, tekst, wzór, znak;6,70;4,5;spełnia
@@ -36,4 +31,20 @@
 #291D41;#C4A1FF;napis, pole, tekst, wzór, znak;7,35;4,5;spełnia
 #3F2B61;#C4A1FF;wzór;5,72;3;spełnia
 #6D5392;#F7F0FF;wzór;5,71;3;spełnia
-#9C3835;#FFF4EA;drugi akcent, ikona, obrys;6,39;4,5;spełnia
+#1C0405;#FCE8E6;tekst, wzór, znak;16,67;4,5;spełnia
+#1C0405;#E88A86;drugi akcent, ikona, obrys, wzór;7,87;4,5;spełnia
+#9A0D1B;#FCE8E6;pole, napis, wzór;7,28;4,5;spełnia
+#400404;#FCE8E6;pole, napis;14,41;4,5;spełnia
+#400404;#E88A86;wzór;6,80;3;spełnia
+#6A040F;#E88A86;wzór;5,14;3;spełnia
+#1C0405;#9A0D1B;znak (ozdobny);2,29;3;poniżej progu, tylko ozdobnie
+#400404;#9A0D1B;wzór (ozdobny);1,98;3;poniżej progu, tylko ozdobnie
+#263612;#B7CB92;znak na szałwii;7,39;3;spełnia
+#3F5424;#B7CB92;napis na szałwii;4,78;4,5;spełnia
+#4D2A0E;#916425;wzór;2,45;3;poniżej progu, tylko ozdobnie
+#4D2A0E;#E8B84A;pole, wzór;6,89;3;spełnia
+#090E01;#E8B84A;oko znaku;10,59;3;spełnia
+#071630;#E8B84A;oko znaku;9,76;3;spełnia
+#1C0405;#E8B84A;oko znaku;10,65;3;spełnia
+#202327;#E8B84A;oko znaku;8,55;3;spełnia
+#291D41;#E8B84A;oko znaku;8,46;3;spełnia
