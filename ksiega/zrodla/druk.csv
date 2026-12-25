@@ -5,6 +5,7 @@ Komodrop;Oliwka;Linia;#4E6B34;78;107;52;73;38;100;30;371 PC;7,0;do weryfikacji n
 Komodrop;Porost;Drugi akcent;#A9C47F;169;196;127;38;9;67;0;367 PC;7,7;do weryfikacji na wydruku próbnym;przybliżony
 Komodrop;Kość;Tekst;#F2EFE4;242;239;228;4;4;10;0;7527 PC;2,4;do weryfikacji na wydruku próbnym;bliski
 Komodrop;Złoto znaku;Akcent;#E8B84A;232;184;74;9;29;89;0;7407 PC;1,5;do weryfikacji na wydruku próbnym;bliski
+Komodrop;Złoto faktury;Mikrowzór;#C4922C;196;146;44;;;;;;;"w druku realizuj lakierem UV, tłoczeniem lub grawerem; drugą farbę dobierz po próbie";tylko ekran
 Studio;Las nocą;Tło;#090E01;9;14;1;73;65;70;87;419 PC;16,4;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Komodrop Noc, Store Igliwie";słaby, dobierz z wzornika
 Studio;Ciemna zieleń;Powierzchnia;#263612;38;54;18;72;56;83;73;5743 PC;11,8;do weryfikacji na wydruku próbnym;słaby, dobierz z wzornika
 Studio;Stonowana zieleń;Linia;#536A36;83;106;54;70;40;100;30;5753 PC;4,3;do weryfikacji na wydruku próbnym;bliski
@@ -14,34 +15,42 @@ Studio;Jasne złoto;Akcent;#E0C16C;224;193;108;13;22;73;0;135 PC;8,7;do weryfika
 Studio;Jasny brąz;Detal;#916425;145;100;37;35;60;100;24;464 PC;5,3;do weryfikacji na wydruku próbnym;przybliżony
 Studio;Ciemny brąz;Podłoże;#4D2A0E;77;42;14;52;71;83;73;4625 PC;8,0;do weryfikacji na wydruku próbnym;przybliżony
 Studio;Ciemne złoto;Detal;#C89116;200;145;22;22;44;100;3;1245 PC;6,7;do weryfikacji na wydruku próbnym;przybliżony
+Studio;Złoto oka;Oko znaku;#E8B84A;232;184;74;9;29;89;0;7407 PC;1,5;do weryfikacji na wydruku próbnym;bliski
+Studio;Szałwia;Tło jasne;#B7CB92;183;203;146;31;9;55;0;577 PC;2,3;do weryfikacji na wydruku próbnym;bliski
+Studio;Ciemna szałwia;Napis na szałwii;#3F5424;63;84;36;72;47;100;47;5747 PC;3,2;do weryfikacji na wydruku próbnym;bliski
 Store;Igliwie;Tło;#172318;23;35;24;75;60;73;84;419 PC;9,4;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Komodrop Noc, Studio Las nocą";przybliżony
 Store;Zieleń butelkowa;Powierzchnia;#2D412F;45;65;47;79;51;87;67;Black 3 PC;4,4;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Komodrop Mech";bliski
 Store;Szałwia;Linia;#566C52;86;108;82;68;41;77;28;5615 PC;7,8;do weryfikacji na wydruku próbnym;przybliżony
 Store;Len;Drugi akcent;#9EB393;158;179;147;42;20;50;0;7494 PC;7,6;do weryfikacji na wydruku próbnym;przybliżony
 Store;Kość;Tekst;#F2EFE4;242;239;228;4;4;10;0;7527 PC;2,4;do weryfikacji na wydruku próbnym;bliski
 Store;Złoto;Akcent;#E8B84A;232;184;74;9;29;89;0;7407 PC;1,5;do weryfikacji na wydruku próbnym;bliski
+Store;Ciemny brąz;Podłoże;#4D2A0E;77;42;14;52;71;83;73;4625 PC;8,0;do weryfikacji na wydruku próbnym;przybliżony
+Store;Jasny brąz;Wzór na brązie;#916425;145;100;37;35;60;100;24;464 PC;5,3;do weryfikacji na wydruku próbnym;przybliżony
 Academy;Granat;Tło;#071630;7;22;48;83;73;60;81;Black 6 PC;11,6;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Code Grafit";słaby, dobierz z wzornika
 Academy;Atrament;Powierzchnia;#142D50;20;45;80;98;81;36;61;289 PC;7,2;do weryfikacji na wydruku próbnym;przybliżony
 Academy;Stal;Linia;#3B618A;59;97;138;90;67;25;8;534 PC;5,9;do weryfikacji na wydruku próbnym;przybliżony
 Academy;Błękit łupkowy;Drugi akcent;#7297BD;114;151;189;60;35;12;0;652 PC;3,7;do weryfikacji na wydruku próbnym;bliski
 Academy;Papier;Tekst;#EAF4FF;234;244;255;6;2;0;0;649 PC;3,9;do weryfikacji na wydruku próbnym;bliski
 Academy;Błękit;Akcent;#9ED4FF;158;212;255;34;6;0;0;543 PC;6,3;do weryfikacji na wydruku próbnym;przybliżony
-Films;Krem;Tło;#FFF4EA;255;244;234;0;4;7;0;705 PC;4,2;do weryfikacji na wydruku próbnym;bliski
-Films;Jasny róż;Powierzchnia;#FFE4D7;255;228;215;0;12;13;0;489 PC;3,2;do weryfikacji na wydruku próbnym;bliski
-Films;Koral;Linia;#DF8574;223;133;116;9;60;55;0;7419 PC;7,5;do weryfikacji na wydruku próbnym;przybliżony
-Films;Cegła;Drugi akcent;#9C3835;156;56;53;26;97;98;23;188 PC;4,4;do weryfikacji na wydruku próbnym;bliski
-Films;Bordo;Tekst;#6A171B;106;23;27;36;96;89;58;1817 PC;8,7;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Films Ciemna czerwień";przybliżony
-Films;Ciemna czerwień;Akcent;#4D0000;77;0;0;53;79;71;78;1817 PC;16,0;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Films Bordo";słaby, dobierz z wzornika
+Academy;Złoto oka;Oko znaku;#E8B84A;232;184;74;9;29;89;0;7407 PC;1,5;do weryfikacji na wydruku próbnym;bliski
+Films;Czarna wiśnia;Tło;#1C0405;28;4;5;67;70;65;88;412 PC;18,6;do weryfikacji na wydruku próbnym;słaby, dobierz z wzornika
+Films;Burgund;Powierzchnia;#400404;64;4;4;55;76;68;81;4695 PC;16,9;do weryfikacji na wydruku próbnym;słaby, dobierz z wzornika
+Films;Bordo;Linia;#6A040F;106;4;15;40;94;85;61;188 PC;13,3;do weryfikacji na wydruku próbnym;słaby, dobierz z wzornika
+Films;Jasna czerwień;Drugi akcent;#E88A86;232;138;134;5;59;41;0;1777 PC;4,7;do weryfikacji na wydruku próbnym;bliski
+Films;Blady róż;Tekst;#FCE8E6;252;232;230;1;10;5;0;7422 PC;0,4;do weryfikacji na wydruku próbnym;bliski
+Films;Krew;Akcent;#9A0D1B;154;13;27;24;100;100;29;1807 PC;9,9;do weryfikacji na wydruku próbnym;przybliżony
+Films;Złoto oka;Oko znaku;#E8B84A;232;184;74;9;29;89;0;7407 PC;1,5;do weryfikacji na wydruku próbnym;bliski
 Code;Grafit;Tło;#202327;32;35;39;78;68;63;86;Black 6 PC;7,0;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Academy Granat";przybliżony
 Code;Węgiel;Powierzchnia;#35393F;53;57;63;79;70;57;65;433 PC;2,8;do weryfikacji na wydruku próbnym;bliski
 Code;Krzemień;Linia;#605F5B;96;95;91;61;55;59;31;Black 7 PC;2,7;do weryfikacji na wydruku próbnym;bliski
 Code;Kamień;Drugi akcent;#A19A90;161;154;144;40;36;43;2;Warm Gray 8 PC;2,2;do weryfikacji na wydruku próbnym;bliski
 Code;Pergamin;Tekst;#FFF3E4;255;243;228;0;4;9;0;7506 PC;4,2;do weryfikacji na wydruku próbnym;bliski
 Code;Pomarańcz;Akcent;#FF8A28;255;138;40;0;58;100;0;Orange 021 PC;8,6;do weryfikacji na wydruku próbnym;przybliżony
+Code;Złoto oka;Oko znaku;#E8B84A;232;184;74;9;29;89;0;7407 PC;1,5;do weryfikacji na wydruku próbnym;bliski
 Webs;Śliwka;Tło;#291D41;41;29;65;83;83;45;73;276 PC;9,5;do weryfikacji na wydruku próbnym;przybliżony
 Webs;Bakłażan;Powierzchnia;#3F2B61;63;43;97;91;100;26;34;2695 PC;3,3;do weryfikacji na wydruku próbnym;bliski
 Webs;Wrzos;Linia;#6D5392;109;83;146;71;84;11;1;668 PC;10,5;do weryfikacji na wydruku próbnym;słaby, dobierz z wzornika
 Webs;Lawenda;Drugi akcent;#9980BD;153;128;189;44;56;0;0;528 PC;3,2;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Webs Fiolet";bliski
 Webs;Biel liliowa;Tekst;#F7F0FF;247;240;255;2;5;0;0;7436 PC;3,7;do weryfikacji na wydruku próbnym;bliski
 Webs;Fiolet;Akcent;#C4A1FF;196;161;255;28;39;0;0;528 PC;22,3;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Webs Lawenda";słaby, dobierz z wzornika
-Komodrop;Złoto faktury;Mikrowzór;#C4922C;196;146;44;;;;;;;"w druku realizuj lakierem UV, tłoczeniem lub grawerem; drugą farbę dobierz po próbie";tylko ekran
+Webs;Złoto oka;Oko znaku;#E8B84A;232;184;74;9;29;89;0;7407 PC;1,5;do weryfikacji na wydruku próbnym;bliski

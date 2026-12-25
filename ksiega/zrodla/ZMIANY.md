@@ -1,5 +1,26 @@
 # Komodrop · rejestr zmian
 
+## Wydanie 2027.5 · 22 grudnia 2026
+
+**Nowe barwy w paletach (decyzja właściciela)**
+- Kolory użyte w obrazkach podglądu linku stały się barwami marki zamiast wyjątków spoza palet.
+- Złoto oka #E8B84A (tokens → kolory.zlotoOka) w paletach Studio, Academy, Films, Code i Webs. Komodrop i Store miały je już jako akcent.
+- Studio: szałwia #B7CB92 (jasne tło) i ciemna szałwia #3F5424 (napis na szałwii).
+- Store: ciemny brąz #4D2A0E (podłoże) i jasny brąz #916425 (wzór na brązie).
+- druk.csv, kontrast.csv i tokens.json → druk przeliczone tą samą metodą (Artifex CMYK SWOP, Pantone PC, CIE76).
+
+**Films w krwistej palecie (decyzja właściciela)**
+- Nowa paleta: tło #1C0405 (zamiast czerni), powierzchnia #400404, linia #6A040F, drugi akcent #E88A86, tekst #FCE8E6 (zamiast bieli), akcent #9A0D1B. Films nie ma już jasnego tła.
+- Znak: rama #9A0D1B, złote koło oka, źrenica #6A040F, blik #FCE8E6. Napis FILMS #FCE8E6, podpis #E88A86.
+- Wzory: A tło #400404, rysunek #9A0D1B, akcent #E88A86; B tło #FCE8E6, rysunek #9A0D1B, akcent #1C0405; C tło #E88A86, rysunek #6A040F, akcent #1C0405. Haft jak A.
+- Rama znaku (2,29 : 1) i rysunek wzoru A (1,98 : 1) są poniżej progu 3 : 1 dla grafiki. To wybór estetyczny: traktuj je jako ozdobę, nie nośnik informacji.
+
+**Poprawki oka w znakach projektów (decyzja właściciela)**
+- Wariant podstawowy: złote koło oka w Studio, Academy, Films, Code i Webs. Academy: źrenica granatowa, blik błękitny. Webs: blik w kolorze akcentu.
+- Store: całe oko na torbie większe o 32% (wszystkie poziomy i warianty).
+- Academy: otwór oka domknięty od dołu, oko mniejsze (×0,83) i wyśrodkowane, z równymi odstępami od krawędzi otoku (wszystkie poziomy i warianty).
+- Generator: narzedzia/ramy_gpt.py (SKALA_OKA, ZLOTE_OKO). tokens.json → geometria.okoGalezi ma nowe środki i promienie Store i Academy.
+
 ## Wydanie 2027.4 · 20 grudnia 2026
 
 **Nazwy projektów (decyzja właściciela)**
