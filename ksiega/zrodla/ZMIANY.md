@@ -1,5 +1,15 @@
 # Komodrop · rejestr zmian
 
+## Wydanie 2027.6 · 25 grudnia 2026
+
+**Studio i Store jak na obrazkach podglądu linku (decyzja właściciela)**
+- Studio ma jasne tło: szałwia #B7CB92. Znak (słuchawki, pierścień, źrenica) #263612, złote koło oka #E8B84A, blik #E9F0D7. Napis KOMODROP #263612, podpis STUDIO #3F5424.
+- Nowe role palety Studio: tło #B7CB92, powierzchnia #E9F0D7, linia #859C60, drugi akcent #3F5424, tekst #263612, akcent #E0C16C. Dawne tło #090E01 zostaje jako tło wzorów (tokens → kolory.tloWzoru). Przycisk na jasnym tle: pole #263612, napis #E9F0D7.
+- Store ma tło w ciemnym brązie #4D2A0E. Torba #172318, złoty uchwyt i koło oka #E8B84A, blik #F2EFE4.
+- Nowe role palety Store: tło #4D2A0E, powierzchnia #172318, linia #916425, drugi akcent #9EB393, tekst #F2EFE4, akcent #E8B84A. Wzór A: tło #4D2A0E, rysunek #916425, akcent #E8B84A (także haft).
+- Torba na brązie ma kontrast 1,28 : 1, a linia wzoru Store A 2,45 : 1: oznaczone w kontrast.csv jako ozdobne. Dlatego znak Store najlepiej kłaść na złotym kaflu, jak w obrazku podglądu.
+- Karty znaku w księdze: wariant „na jasnym” leży na najjaśniejszym kolorze palety, „mono jasny” na najciemniejszym.
+
 ## Wydanie 2027.5 · 22 grudnia 2026
 
 **Nowe barwy w paletach (decyzja właściciela)**
