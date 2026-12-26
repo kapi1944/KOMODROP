@@ -1,0 +1,114 @@
+/* wspólne dla stron projektów Grupy Komodrop · wydanie 2027.6 */
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;font-weight:700;text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,5.4vw,72px);line-height:1.02;letter-spacing:-.025em}
+h2{font-size:clamp(28px,3.2vw,42px);line-height:1.1;letter-spacing:-.015em;margin-bottom:.6em}
+h3{font-size:22px;line-height:1.2;margin-bottom:8px}
+p{margin:0 0 1em;max-width:60ch}
+a{color:inherit;text-underline-offset:.2em}
+img,svg{max-width:100%;display:block}
+.w{max-width:1240px;margin:0 auto}
+.band{padding:clamp(44px,6vw,88px) max(5vw,18px)}
+.pow{background:var(--pow)}
+.lead{font-size:clamp(18px,1.5vw,21px);line-height:1.45;margin:1.1em 0 0}
+.drobne{font-size:15px;margin:14px 0 0;color:var(--sec)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:20;background:var(--bp);color:var(--bn);padding:10px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.top{position:sticky;top:0;z-index:10;background:var(--bg)}
+.top .w{display:flex;align-items:center;gap:20px;padding:10px max(5vw,18px);max-width:none}
+.logo img{height:48px;width:auto}
+.top nav{margin-left:auto;display:flex;gap:2px}
+.top nav a{display:flex;align-items:center;min-height:44px;padding:6px 13px;border-radius:12px;text-decoration:none;font-size:16px}
+.top nav a:hover{background:var(--pow)}
+.top nav a[aria-current]{background:var(--ink);color:var(--bg);font-weight:700}
+#menu{display:none;margin-left:auto}
+.btn,.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;border:2px solid var(--bp);background:var(--bp);color:var(--bn);font-weight:700;text-decoration:none;text-align:center}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn2{background:transparent;color:var(--ink);border-color:var(--lin)}
+.btn2:hover{border-color:var(--ink)}
+.maly{min-height:44px;padding:0 16px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
+.zakl{display:flex;flex-wrap:wrap;gap:8px}
+.zakl button,.ab button{min-height:46px;padding:0 18px;border-radius:12px;border:2px solid var(--lin);background:transparent;font-weight:700}
+.zakl button[aria-pressed=true],.ab button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.ab{display:flex}.ab button:first-child{border-radius:12px 0 0 12px;border-right:0}.ab button:last-child{border-radius:0 12px 12px 0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
+.dwa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:start}
+main>.band:first-child{padding-top:clamp(28px,3.6vw,52px)}
+label,.et{display:block;font-weight:700;margin:0 0 8px}
+.pole{margin-bottom:18px}
+textarea,select,input[type=text],input[type=url]{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:2px solid var(--lin);background:var(--pow);font-size:16px}
+textarea{resize:vertical;line-height:1.5;display:block}
+.pow textarea,.pow select,.pow input[type=text],.pow input[type=url]{background:var(--bg)}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--acc)}
+.stan{min-height:1.6em;margin:10px 0 0;font-size:15px}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{padding:16px 0;border-top:2px solid var(--lin)}
+.lista b{display:block;font:700 20px/1.25 "Bricolage Grotesque",sans-serif;margin-bottom:3px}
+footer{padding:28px max(5vw,18px);border-top:2px solid var(--lin);font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:first-child{margin-right:auto}
+@media(max-width:900px){
+.hero,.dwa{grid-template-columns:minmax(0,1fr)}
+#menu{display:inline-flex}
+.top nav{display:none;position:absolute;inset:100% 0 auto;background:var(--bg);padding:8px max(5vw,18px) 24px;grid-template-columns:minmax(0,1fr);border-bottom:2px solid var(--lin)}
+.top nav.otw{display:grid}.top nav a{min-height:52px;font-size:18px}
+}
+@media(max-width:560px){.logo img{height:40px}.zakl button,.ab button{padding:0 14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:root{--bg:#4D2A0E;--pow:#172318;--lin:#916425;--sec:#9EB393;--ink:#F2EFE4;--acc:#E8B84A;--bp:#E8B84A;--bn:#172318;color-scheme:dark}
+.zloty{background:#E8B84A;color:#172318;--ink:#172318;--bg:#E8B84A;--sec:#172318;--lin:#4D2A0E;--acc:#172318;--bp:#172318;--bn:#F2EFE4}
+/* torba papierowa z zestawem */
+.torba{position:relative;width:min(100%,430px);margin:0 auto;aspect-ratio:43/52}
+.torba .uch{position:absolute;left:30%;width:40%;top:8%;height:22%}
+.torba .srodek{position:absolute;left:12%;right:12%;top:12%;height:46%;display:flex;justify-content:center;align-items:flex-start;gap:0}
+.torba .srodek i{flex:none;width:84px;height:172px;margin:0 -13px;border-radius:12px;border:4px solid #F2EFE4;background-size:46px;background-position:center;transform:rotate(var(--r)) translateY(var(--y));animation:wpad .4s ease-out}
+.torba .srodek i.k{width:176px;height:108px;margin:26px -46px 0}
+@keyframes wpad{from{transform:translateY(-60px) rotate(0)}}
+.torba .przod{position:absolute;inset:26% 0 0}
+.torba .przod svg{width:100%;height:100%}
+.torbastan{text-align:center;margin:16px auto 0;min-height:1.6em}
+/* wybór tapet */
+.nast{display:flex;flex-wrap:wrap;gap:20px 40px;margin-bottom:32px}
+.wzory{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px 18px;list-style:none;margin:0;padding:0}
+.wzory button{display:block;width:100%;padding:0;border:0;background:none;text-align:left}
+.wzory .ek{display:block;position:relative;aspect-ratio:9/17;border-radius:16px;background-position:center;background-size:64px;border:4px solid var(--pow);overflow:hidden}
+.wzory.kom{grid-template-columns:repeat(4,minmax(0,1fr))}
+.wzory.kom .ek{aspect-ratio:16/9;border-radius:10px}
+.wzory .ek img{position:absolute;inset:0;margin:auto;width:34%;background:#172318;border-radius:22%;padding:4%}
+.wzory.kom .ek img{width:17%;padding:2%}
+.wzory button:hover .ek{border-color:var(--sec)}
+.wzory [aria-pressed=true] .ek{border-color:var(--acc)}
+.wzory .op{display:flex;justify-content:space-between;gap:8px;margin-top:9px;font-weight:700;font-size:16px}
+.wzory [aria-pressed=true] .op span:last-child{color:var(--acc)}
+.wzory .op span:last-child{font-weight:400;white-space:nowrap}
+/* zamówienie */
+.kosz{list-style:none;margin:0;padding:0}
+.kosz li{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:14px;align-items:center;padding:12px 0;border-top:2px solid var(--lin)}
+.kosz i{height:44px;border-radius:8px;background-size:30px;background-position:center}
+.kosz small{display:block;font-size:15px;color:var(--sec)}
+.suma{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);padding-top:16px;margin:0;max-width:none;font-weight:700}
+.suma b{font:700 44px/1 "Bricolage Grotesque",sans-serif}
+.odbior{border-top:2px solid var(--lin);margin-top:28px;padding-top:22px}
+.odbior .pl{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.licencja{width:100%;max-width:340px;border-radius:6px;margin-top:18px}
+/* tryby */
+.tryby{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.tryby p{margin:0}.tryby h3{font-size:26px}
+/* opakowania */
+.opak{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 28px;align-items:end}
+.opak figure{margin:0}.opak svg{width:100%;max-width:270px}
+figcaption{margin-top:16px;font-size:16px;min-height:6.4em}figcaption b{display:block;font:700 22px/1.2 "Bricolage Grotesque",sans-serif;margin-bottom:4px}
+.wlepki{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.wlepki>*{width:112px;height:112px;border:6px solid #F2EFE4;box-shadow:0 2px 0 #172318;background-size:60px;background-position:center;flex:none}
+.wlepki .o{border-radius:50%}.wlepki .z{border-radius:26px}.wlepki .d{width:190px;height:78px;border-radius:14px}
+.wlepki img{background:#172318;padding:14px}
+@media(max-width:900px){.wzory,.wzory.kom{grid-template-columns:repeat(3,minmax(0,1fr))}.tryby{grid-template-columns:minmax(0,1fr)}.opak{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.wzory{gap:18px 12px}.wzory.kom{grid-template-columns:repeat(2,minmax(0,1fr))}.wzory .op{display:block;font-size:15px}.wzory .op span{display:block}
+.wzory .ek{border-radius:12px;background-size:44px}
+.kosz li{grid-template-columns:44px minmax(0,1fr) auto;gap:4px 14px}.kosz .usun{grid-column:2;justify-self:start}
+.opak{gap:26px 16px}figcaption b{font-size:19px}.wlepki>*{width:92px;height:92px}.wlepki .d{width:160px;height:66px}}

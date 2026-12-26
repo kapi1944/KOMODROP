@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Komodrop Store · Tapety za 0,00 zł i produkty we wzorach Komodrop</title>
+<meta name="description" content="Tapety na telefon i komputer za 0,00 zł, z licencją na Twoje imię. Kolejne produkty są w przygotowaniu.">
+<meta name="theme-color" content="#4D2A0E">
+<link rel="canonical" href="https://store.komodrop.pl/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pl_PL"><meta property="og:url" content="https://store.komodrop.pl/">
+<meta property="og:title" content="Komodrop Store · Tapety za 0,00 zł i produkty we wzorach Komodrop"><meta property="og:description" content="Tapety na telefon i komputer za 0,00 zł, z licencją na Twoje imię. Kolejne produkty są w przygotowaniu.">
+<meta property="og:image" content="https://store.komodrop.pl/assets/og-STO.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/znaki/ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header class="top"><div class="w">
+<a class="logo" href="index.html"><img src="assets/znaki/poziome.svg" alt="Komodrop Store, strona główna" width="175" height="48"></a>
+<button id="menu" class="btn2 maly" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Menu"><a href="#tapety">Tapety</a><a href="#zamowienie">Zestaw</a><a href="#produkty">Produkty</a><a href="#opakowania">Opakowania</a><a href="#dostep">Wcześniejszy dostęp</a></nav>
+</div></header>
+<main id="tresc">
+<section class="band"><div class="w hero"><div><h1>Zacznij od tapety za 0,00 zł.</h1><p class="lead">Wybierz wzór na telefon albo komputer i spakuj swój zestaw. Dostajesz pliki w pełnej rozdzielczości oraz licencję na swoje imię.</p><div class="cta"><a class="btn" href="#tapety">Wybierz tapety</a><a class="btn2" href="#produkty">Co będzie dalej</a></div></div>
+<div><div class="torba"><svg class="uch" viewBox="0 0 170 110" preserveAspectRatio="none" aria-hidden="true"><path d="M20 110V52Q20 8 64 8H106Q150 8 150 52V110" fill="none" stroke="#9EB393" stroke-width="9"/></svg><div class="srodek" id="srodek" aria-hidden="true"></div><div class="przod" aria-hidden="true"><svg viewBox="0 0 430 385" preserveAspectRatio="none"><path d="M0 14L18 0L36 14L54 0L72 14L90 0L108 14L126 0L144 14L162 0L180 14L198 0L215 14L232 0L250 14L268 0L286 14L304 0L322 14L340 0L358 14L376 0L394 14L412 0L430 14V385H0Z" fill="#E8B84A"/><path d="M0 14V385H26V34Z" fill="#916425"/><path d="M430 14V385H404V34Z" fill="#916425"/><path d="M26 330H404" stroke="#4D2A0E" stroke-width="2" opacity=".45"/><image href="assets/znaki/sygnet.svg" x="140" y="96" width="150" height="150"/><path d="M26 288H404V330H26Z" fill="#4D2A0E"/></svg></div></div><p class="torbastan" id="torbastan" role="status">Torba czeka na pierwszy wzór.</p></div></div></section>
+
+<section class="band pow" id="tapety"><div class="w"><h2>Wybierz wzory</h2>
+<div class="nast"><div><p class="et" id="e-urz">Urządzenie</p><div class="ab" role="group" aria-labelledby="e-urz" id="urz"><button type="button" data-v="t" aria-pressed="true">Telefon</button><button type="button" data-v="k" aria-pressed="false">Komputer</button></div></div>
+<div><p class="et" id="e-kol">Kolor</p><div class="zakl" role="group" aria-labelledby="e-kol" id="kol"><button type="button" data-v="A" aria-pressed="true">Brązowy</button><button type="button" data-v="B" aria-pressed="false">Jasny</button><button type="button" data-v="C" aria-pressed="false">Złoty</button></div></div>
+<div><p class="et" id="e-zn">Wersja</p><div class="ab" role="group" aria-labelledby="e-zn" id="zn"><button type="button" data-v="1" aria-pressed="true">Ze znakiem</button><button type="button" data-v="0" aria-pressed="false">Sam wzór</button></div></div></div>
+<ul class="wzory" id="wzory"></ul></div></section>
+
+<section class="band" id="zamowienie"><div class="w dwa"><div><h2>Twój zestaw</h2><p id="pusty">Zestaw jest pusty. Możesz połączyć kilka tapet na telefon i komputer w jednym zamówieniu.</p><ul class="kosz" id="kosz"></ul><p class="suma"><span>Razem</span><b>0,00 zł</b></p></div>
+<div><h2>Licencja na Twoje imię</h2><p>Do każdego zamówienia tworzymy licencję z imieniem, numerem i listą tapet. Imię zostaje w Twojej przeglądarce, nigdzie go nie wysyłamy.</p>
+<form id="zam" novalidate><div class="pole"><label for="imie">Imię i nazwisko lub pseudonim</label><input id="imie" type="text" autocomplete="name" maxlength="60"></div><button class="btn">Odbierz za 0,00 zł</button><p class="stan" id="zamstan" role="status"></p></form>
+<div class="odbior" id="odbior" hidden><h3 tabindex="-1" id="odb-h">Gotowe, pobierz swoje pliki</h3><div class="pl" id="pliki"></div><img class="licencja" id="lic" alt=""></div></div></div></section>
+
+<section class="band zloty" id="produkty"><div class="w"><h2>Każdy produkt powstanie we właściwy dla siebie sposób</h2><div class="tryby">
+<div><h3>Stała oferta</h3><p>Rzeczy, które mamy przygotowane i wysyłamy bez czekania na produkcję.</p></div>
+<div><h3>Przedsprzedaż</h3><p>Zamawiasz przed produkcją. Termin wysyłki będzie podany przy produkcie, zanim zapłacisz.</p></div>
+<div><h3>Na zamówienie</h3><p>Powstaje dopiero dla Ciebie, z materiałów premium. Czekasz dłużej, a dostajesz egzemplarz, którego nie ma nikt inny.</p></div></div>
+<p class="drobne" style="margin-top:32px">Produkty są w przygotowaniu. Przy każdym oznaczymy, w którym z tych trzech trybów powstaje.</p></div></section>
+
+<section class="band pow" id="opakowania"><div class="w"><h2>Opakowanie też jest nasze</h2><p>Projektujemy je razem z produktami. To pierwsze szkice.</p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<pattern id="pA" width="58" height="58" patternUnits="userSpaceOnUse"><image href="assets/wzory/STO-04-A.svg" width="58" height="58"/></pattern>
+<pattern id="pB" width="58" height="58" patternUnits="userSpaceOnUse"><image href="assets/wzory/STO-07-B.svg" width="58" height="58"/></pattern>
+<pattern id="pC" width="58" height="58" patternUnits="userSpaceOnUse"><image href="assets/wzory/STO-09-C.svg" width="58" height="58"/></pattern></defs></svg>
+<div class="opak" style="margin-top:36px">
+<figure><svg viewBox="0 0 240 270" role="img" aria-label="Papierowa torba zakupowa ze znakiem Store"><path d="M86 62V36Q86 12 110 12H130Q154 12 154 36V62" fill="none" stroke="#9EB393" stroke-width="6"/><path d="M36 58H204V262H36Z" fill="#E8B84A"/><path d="M36 58H52V262H36Z" fill="#916425"/><path d="M52 206H204V262H52Z" fill="url(#pA)"/><image href="assets/znaki/sygnet.svg" x="86" y="88" width="84" height="84"/></svg><figcaption><b>Torba papierowa</b>Na zakupy odbierane na miejscu. Ta sama, którą widzisz w naszym znaku.</figcaption></figure>
+<figure><svg viewBox="0 0 240 270" role="img" aria-label="Pudełko z wieczkiem we wzór Jodełka"><path d="M22 150H218V262H22Z" fill="#916425"/><path d="M14 104H226V158H14Z" fill="url(#pB)"/><path d="M104 104H136V262H104Z" fill="#E8B84A"/><image href="assets/znaki/sygnet.svg" x="94" y="178" width="52" height="52"/></svg><figcaption><b>Pudełko</b>Na rzeczy, które mogą się potłuc. Wieczko ma wzór, spód zostaje gładki.</figcaption></figure>
+<figure><svg viewBox="0 0 240 270" role="img" aria-label="Koperta wysyłkowa z klapką we wzór Łańcuszek"><path d="M14 112H226V262H14Z" fill="#F2EFE4"/><path d="M14 112H226L120 206Z" fill="url(#pC)"/><circle cx="120" cy="198" r="24" fill="#4D2A0E"/><image href="assets/znaki/sygnet.svg" x="103" y="181" width="34" height="34"/></svg><figcaption><b>Koperta</b>Na płaskie rzeczy. Zamyka ją okrągła wlepka.</figcaption></figure>
+<figure><svg viewBox="0 0 240 270" role="img" aria-label="Pakiet wlepek z kartonikiem"><path d="M46 92H194V262H46Z" fill="#566C52"/><path d="M46 42H194V104H46Z" fill="url(#pA)"/><circle cx="120" cy="62" r="8" fill="#172318"/><circle cx="92" cy="156" r="30" fill="#E8B84A" stroke="#F2EFE4" stroke-width="5"/><rect x="118" y="142" width="58" height="58" rx="12" fill="url(#pC)" stroke="#F2EFE4" stroke-width="5" transform="rotate(9 147 171)"/><rect x="66" y="202" width="82" height="36" rx="8" fill="url(#pB)" stroke="#F2EFE4" stroke-width="5" transform="rotate(-6 107 220)"/></svg><figcaption><b>Pakiet wlepek</b>Dokładamy go do każdego zamówienia, które wysyłamy albo wydajemy na miejscu.</figcaption></figure>
+</div></div></section>
+
+<section class="band"><div class="w dwa"><div><h2>Wlepki w każdej paczce</h2><p>Na laptop, futerał albo kubek. Projektujemy je sami.</p><p class="drobne">Naklejaj je tylko tam, gdzie masz na to zgodę. Komodrop nie odpowiada za wlepki naklejone przez osoby trzecie, niezwiązane z marką, w miejscach niedozwolonych ani w takich, w których mogłyby naruszać powagę miejsc świętych lub miejsc kultu.</p></div>
+<div class="wlepki" role="img" aria-label="Szkice wlepek: znak Store i wzory"><img class="z" src="assets/znaki/sygnet.svg" alt=""><i class="o" style="background-image:url(assets/wzory/STO-04-C.svg)"></i><i class="d" style="background-image:url(assets/wzory/STO-08-A.svg)"></i><i class="o" style="background-image:url(assets/wzory/STO-11-A.svg)"></i><i class="z" style="background-image:url(assets/wzory/STO-04-B.svg)"></i></div></div></section>
+
+<section class="band pow" id="dostep"><div class="w dwa"><div><h2>Zobacz nowe rzeczy przed innymi</h2><p>Kto się zapisze, dostanie dostęp do nowych produktów, zanim pokażemy je wszystkim. Zapisujesz się jednym mailem i w ten sam sposób możesz zrezygnować.</p></div><div><div class="cta" style="margin-top:0"><a class="btn" href="mailto:kontakt@komodrop.pl?subject=Store%3A%20wcze%C5%9Bniejszy%20dost%C4%99p&amp;body=Cze%C5%9B%C4%87!%20Chc%C4%99%20wcze%C5%9Bniejszy%20dost%C4%99p%20do%20nowych%20produkt%C3%B3w.%0A%0ANajbardziej%20czekam%20na%3A%20">Zapisz mnie mailem</a></div><p class="drobne">Możesz dopisać, na jaki produkt czekasz najbardziej.</p></div></div></section>
+
+</main>
+<footer><div class="w"><p>Komodrop Studio · Trzebiatów</p><p><a href="mailto:kontakt@komodrop.pl">kontakt@komodrop.pl</a></p><p><a href="https://komodrop.pl">Grupa Komodrop</a></p></div></footer>
+<script src="assets/wzory.js"></script>
+<script src="assets/store.js"></script>
+</body>
+</html>
