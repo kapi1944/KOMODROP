@@ -27,4 +27,4 @@ Jedynym źródłem znaków jest `ksiega/zrodla/znaki`. Kopii w stronach nie popr
 python3 narzedzia/loga.py
 ```
 
-Polecenie odświeża stronę główną, księgę, ikony i loga projektów, obrazki podglądu linku oraz pakiet źródeł. Zmienia też adresy obrazków, żeby telefony nie pokazywały starych wersji. Każdy pull request sprawdza automatycznie, czy loga są zgodne z księgą.
+Polecenie odświeża stronę główną, księgę, ikony i loga projektów, obrazki podglądu linku, kopie skryptu mrugania oka (`assets/oko.js`) oraz pakiet źródeł. Zmienia też adresy obrazków, żeby telefony nie pokazywały starych wersji. Każdy pull request sprawdza automatycznie, czy loga są zgodne z księgą.
