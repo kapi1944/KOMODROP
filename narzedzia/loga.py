@@ -9,7 +9,8 @@ Poprawka logo = zmiana w źródle i jedno uruchomienie:
 
 Co odświeża:
   1. znaki wpisane w index.html i ksiega/index.html (elementy z atrybutem data-znak),
-  2. kopie w <projekt>/assets/znaki i znak w store/assets/wzory.js,
+  2. kopie w <projekt>/assets/znaki i znak w store/assets/wzory.js oraz
+     skrypt mrugania assets/oko.js w <projekt>/assets i ksiega/assets,
   3. obrazki podglądu linku assets/og i ich kopie w projektach,
   4. adresy obrazków i znaków (?v=...), żeby telefony i komunikatory nie pokazywały starych wersji,
   5. znaki, wzory i tokens.json w ZIP-ie ze źródłami księgi.
@@ -60,11 +61,12 @@ def hero(s):
     """Znak grupy z animacją na górze strony: numerowane fale, źrenica i blik przycięty jej kształtem."""
     n = iter(range(1, 100))
     s = re.sub(FALA, lambda m: m[0].replace('<path ', f'<path pathLength="1" class="fala f{next(n)}" ', 1), s)
+    s = s.replace('<circle ', '<circle class="oko" ', 1)
     s = s.replace('<g transform="rotate(', '<g class="zr" transform="rotate(', 1)
     obrot, d = re.search(r'<g class="zr" transform="([^"]+)"><path d="([^"]+)"', s).groups()
     glowa, blik, reszta = s.rpartition('<circle ')
     s = glowa + blik + re.sub(r'( r="[^"]*")', r'\1 clip-path="url(#zr-clip)"', reszta, count=1)
-    return f'<defs><clipPath id="zr-clip"><path class="zrc" transform="{obrot}" d="{d}"/></clipPath></defs>', s
+    return f'<defs><clipPath id="zr-clip" transform="{obrot}"><path class="zrc" d="{d}"/></clipPath></defs>', s
 
 
 def tresc(opis):
@@ -131,6 +133,8 @@ def kopie():
     if n != 1:
         sys.exit('store/assets/wzory.js: brak stałej ZNAK')
     zapisz(f, s)
+    for kat in (*KATALOGI.values(), 'ksiega'):
+        zapisz(REPO / kat / 'assets/oko.js', (REPO / 'assets/oko.js').read_bytes())
 
 
 # ───────── 3. obrazki podglądu linku (układ i kolory zatwierdzone 21–25.12.2026) ─────────
