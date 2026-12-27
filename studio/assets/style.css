@@ -146,14 +146,17 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 @media(max-width:560px){.zdj{grid-template-columns:minmax(0,1fr)}.zdj figure:first-child{min-height:320px}}
 /* głosy postaci */
 #glosy{margin-top:clamp(28px,4vw,48px)}
-.obsada{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:18px 0 28px}
-.obsada button{padding:0;border:3px solid var(--lin);border-radius:18px;background:transparent;overflow:hidden;font-weight:700;font-size:15px;line-height:1.2}
-.obsada svg{display:block;width:100%}.obsada span{display:grid;place-items:center;min-height:48px;padding:6px}
+.obsada{display:grid;gap:18px;margin:18px 0 34px}
+.obsada h3{font-size:17px;margin:0 0 8px;color:var(--sec)}
+.gr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.obsada button{display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;padding:0;border:3px solid var(--lin);border-radius:16px;background:transparent;overflow:hidden;font-weight:700;font-size:16px;line-height:1.2;text-align:left}
+.obsada svg{display:block;width:100%;height:100%}.obsada span{padding:6px 12px}
 .obsada button:hover{border-color:var(--ink)}.obsada [aria-pressed=true]{border-color:var(--acc);background:var(--acc);color:var(--bn)}
 .glos{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(22px,4vw,56px);align-items:center}
 .glos+.glos{margin-top:28px}.portret{width:100%;border-radius:22px;display:block}
 .glos h3{font-size:clamp(28px,3.4vw,44px);margin:0 0 6px}.glos blockquote{margin:18px 0;font-size:clamp(19px,1.9vw,24px);line-height:1.4;max-width:34ch}
 .glos .ster{margin-top:18px}.glos button:disabled{opacity:1;border-style:dashed;color:var(--sec);cursor:default}
 .usta{transform-box:fill-box;transform-origin:50% 30%}
-@media(max-width:900px){.obsada{grid-template-columns:repeat(3,minmax(0,1fr))}.glos{grid-template-columns:minmax(0,1fr)}.portret{max-width:300px;margin:auto}}
-@media(max-width:560px){.obsada{gap:8px}.obsada button{font-size:14px}}
+@media(max-width:900px){.gr{grid-template-columns:repeat(2,minmax(0,1fr))}.glos{grid-template-columns:minmax(0,1fr)}.portret{max-width:300px;margin:auto}}
+@media(max-width:560px){.gr{gap:8px}.obsada button{grid-template-columns:52px minmax(0,1fr);font-size:14px}.obsada span{padding:4px 2px 4px 8px}}
+@media(max-width:380px){.obsada button{grid-template-columns:42px minmax(0,1fr);font-size:13px}.obsada span{padding-left:6px}}
