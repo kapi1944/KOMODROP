@@ -142,9 +142,10 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 @media(max-width:560px){.zdj{grid-template-columns:minmax(0,1fr)}.zdj figure:first-child{min-height:320px}}
 /* głosy postaci */
 #glosy{margin-top:clamp(28px,4vw,48px)}
-.obsada{display:grid;gap:18px;margin:18px 0 34px}
-.obsada h3{font-size:17px;margin:0 0 8px;color:var(--sec)}
-.gr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.band.t-mrok{--bg:#090E01;--pow:#263612;--lin:#536A36;--sec:#B7CB92;--ink:#E9F0D7;--acc:#E0C16C;--bp:#E0C16C;--bn:#090E01;color-scheme:dark}
+.band.glosy{transition:background-color .35s}@media(prefers-reduced-motion:reduce){.band.glosy{transition:none}}
+#glosy h2{margin-bottom:16px}#glosy .cel{color:inherit}.kat{margin-bottom:14px}.obsada{margin:0 0 34px}
+.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
 .obsada button{display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;padding:0;border:3px solid var(--lin);border-radius:16px;background:transparent;overflow:hidden;font-weight:700;font-size:16px;line-height:1.2;text-align:left}
 .obsada svg{display:block;width:100%;height:100%}.obsada span{padding:6px 12px}
 .obsada button:hover{border-color:var(--ink)}.obsada [aria-pressed=true]{border-color:var(--acc);background:var(--acc);color:var(--bn)}

@@ -40,9 +40,11 @@ if(g){
 const gl=$('#glosy');
 if(gl){
  const ob=$('.obsada',gl),b=$$('button',ob),G=$$('.glos',gl),spokoj=matchMedia('(prefers-reduced-motion:reduce)').matches,stopy=[];
- const pokaz=i=>{wcisk(b,b[i]);G.forEach((x,j)=>x.hidden=j!==i)};
- ob.hidden=false;b.forEach((x,i)=>x.addEventListener('click',()=>{stopy.forEach(f=>f());pokaz(i)}));pokaz(0);
- $$('[data-wybor]',gl).forEach(a=>a.addEventListener('click',()=>{const n=a.dataset.wybor;const s=$('#l-glos');s.selectedIndex=[...s.options].findIndex(o=>o.text.replace(/\s/g,' ')===n);$('#l-co').value=/^(narrator|głos reklamowy)$/.test(n)?'nagranie lektorskie':'dubbing lub głos postaci';$('#l-co').dispatchEvent(new Event('change'))}));
+ const kat=$('.kat',gl),K=$$('button',kat),R=$$('.gr',ob),sekcja=gl.closest('section');
+ /* kategoria wybranej postaci nadaje tło całej sekcji */
+ const pokaz=i=>{wcisk(b,b[i]);G.forEach((x,j)=>x.hidden=j!==i);const r=b[i].parentElement;R.forEach((x,j)=>{x.hidden=x!==r;if(x===r)wcisk(K,K[j])});sekcja.className='band glosy t-'+r.dataset.tlo};
+ ob.hidden=kat.hidden=false;K.forEach((x,j)=>x.addEventListener('click',()=>$('button',R[j]).click()));b.forEach((x,i)=>x.addEventListener('click',()=>{stopy.forEach(f=>f());pokaz(i)}));pokaz(0);
+ $$('[data-wybor]',gl).forEach(a=>a.addEventListener('click',()=>{const n=a.dataset.wybor;const s=$('#l-glos');s.selectedIndex=[...s.options].findIndex(o=>o.text.replace(/\s/g,' ')===n);$('#l-co').value=/^(narrator|głos reklamowy|głos informacyjny)$/.test(n)?'nagranie lektorskie':'dubbing lub głos postaci';$('#l-co').dispatchEvent(new Event('change'))}));
  G.filter(x=>x.dataset.src).forEach(x=>{
   const a=new Audio(x.dataset.src),graj=$('.graj',x),poz=$('[type=range]',x),czas=$('.czas',x),st=$('.stan',x),u=$('.usta',x);let ctx,an,dane,raf;a.preload='metadata';
   const post=()=>{poz.value=a.currentTime/(a.duration||1)*1000;czas.textContent=fmt(a.currentTime)};
