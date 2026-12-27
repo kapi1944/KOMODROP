@@ -13,4 +13,4 @@ $dni = $u['dni_przechowywania'];
 <h2 style="font-size:26px">Jak długo</h2><p>Zgłoszenia i pliki na serwerze usuwamy po <?= $dni ?> dniach. Korespondencję mailową trzymamy tak długo, jak wymaga tego rozmowa, zlecenie i ewentualne rozliczenia.</p>
 <h2 style="font-size:26px">Kto jeszcze ma dostęp</h2><p>Firma, u której utrzymujemy stronę i pocztę. Nie sprzedajemy danych i nie używamy ich do reklam ani do automatycznych decyzji o Tobie.</p>
 <h2 style="font-size:26px">Twoje prawa</h2><p>Możesz poprosić o dostęp do danych, kopię, poprawienie, usunięcie lub ograniczenie ich użycia, a także wnieść sprzeciw. Masz też prawo do skargi do Prezesa Urzędu Ochrony Danych Osobowych.</p>
-<h2 style="font-size:26px">Pliki cookies</h2><p>Ta strona ich nie używa.</p></div></section></main></body></html>
+<h2 style="font-size:26px">Pliki cookies</h2><p>Ta strona ich nie używa.</p></div></section></main><script src="assets/oko.js"></script></body></html>

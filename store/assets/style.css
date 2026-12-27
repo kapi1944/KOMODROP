@@ -20,7 +20,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 .top{position:sticky;top:0;z-index:10;background:var(--bg)}
 .top .w{display:flex;align-items:center;gap:20px;padding:10px max(5vw,18px);max-width:none}
-.logo img{height:48px;width:auto}
+.logo img,.logo svg{height:48px;width:auto}
 .top nav{margin-left:auto;display:flex;gap:2px}
 .top nav a{display:flex;align-items:center;min-height:44px;padding:6px 13px;border-radius:12px;text-decoration:none;font-size:16px}
 .top nav a:hover{background:var(--pow)}
@@ -56,7 +56,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 .top nav{display:none;position:absolute;inset:100% 0 auto;background:var(--bg);padding:8px max(5vw,18px) 24px;grid-template-columns:minmax(0,1fr);border-bottom:2px solid var(--lin)}
 .top nav.otw{display:grid}.top nav a{min-height:52px;font-size:18px}
 }
-@media(max-width:560px){.logo img{height:40px}.zakl button,.ab button{padding:0 14px}}
+@media(max-width:560px){.logo img,.logo svg{height:40px}.zakl button,.ab button{padding:0 14px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .pod-h{margin:clamp(36px,5vw,64px) 0 .3em}
 /* kalendarz */
