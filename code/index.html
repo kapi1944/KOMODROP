@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Komodrop Code · Automatyzacja powtarzalnej pracy</title>
+<meta name="description" content="Code jest w przygotowaniu. Narzędzie do porządkowania nazw plików działa już teraz.">
+<meta name="theme-color" content="#202327">
+<link rel="canonical" href="https://code.komodrop.pl/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pl_PL"><meta property="og:url" content="https://code.komodrop.pl/">
+<meta property="og:title" content="Komodrop Code · Automatyzacja powtarzalnej pracy"><meta property="og:description" content="Code jest w przygotowaniu. Narzędzie do porządkowania nazw plików działa już teraz.">
+<meta property="og:image" content="https://code.komodrop.pl/assets/og-COD.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/znaki/ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header class="top"><div class="w">
+<a class="logo" href="index.html"><img src="assets/znaki/poziome.svg" alt="Komodrop Code, strona główna" width="175" height="48"></a>
+<button id="menu" class="btn2 maly" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Menu"><a href="#narzedzie">Narzędzie</a><a href="#czas">Licznik czasu</a><a href="#znac">Daj znać</a></nav>
+</div></header>
+<main id="tresc">
+<section class="band" id="narzedzie"><div class="w"><div class="webtop"><div><p class="budowa">W przygotowaniu</p><h1>Automatyzacja powtarzalnej pracy</h1></div><p class="lead">Tworzymy narzędzia, które wykonują za Ciebie powtarzalne zadania przy komputerze. Pierwsze możesz wypróbować poniżej.</p></div>
+<h2 class="pod-h">Uporządkuj nazwy plików</h2><p>Wklej listę nazw i wybierz zasady. Lista nie opuszcza Twojej przeglądarki.</p><div class="narz"><div><label for="wej">Nazwy przed zmianą</label><textarea id="wej" rows="8" spellcheck="false">Oferta FINAL (2).pdf
+oferta_ostateczna_poprawiona.PDF
+Zdjęcie łazienki 3.JPG
+zdjęcie łazienki 3.jpg
+Faktura – marzec.pdf
+notatki ze spotkania.docx</textarea></div>
+<div class="opcje"><label><input type="checkbox" id="o1" checked> Małe litery</label><label><input type="checkbox" id="o2" checked> Bez polskich znaków</label><label><input type="checkbox" id="o3" checked> Data na początku</label><label><input type="checkbox" id="o4"> Numeracja</label></div>
+<div><p class="et" id="wyl">Nazwy po zmianie</p><ol id="wyj" aria-labelledby="wyl"></ol></div></div><div class="ster"><button class="btn" id="kopnazwy">Kopiuj nowe nazwy</button><p class="stan" id="nazstan" role="status"></p></div></div></section>
+<section class="band akcent" id="czas"><div class="w dwa licz"><div><h2>Policz, ile czasu możesz odzyskać</h2><label for="razy">Razy w tygodniu: <output id="razyo"></output></label><input type="range" id="razy" min="1" max="40" value="10"><label for="minut">Minut za każdym razem: <output id="minuto"></output></label><input type="range" id="minut" min="1" max="60" value="12"></div><p class="wynik"><strong id="godz"></strong><span>w roku, licząc 48 tygodni pracy</span></p></div></section>
+<section class="band"><div class="w"><h2>Jak powstaje narzędzie</h2><ol class="kroki"><li><b>Pokazujesz</b>Robisz tę czynność tak jak zwykle, a my zapisujemy każdy krok i wyjątek.</li><li><b>Sprawdzasz</b>Dostajesz prostą wersję i przepuszczasz przez nią prawdziwy przykład.</li><li><b>Używasz</b>Narzędzie trafia tam, gdzie pracujesz: do przeglądarki, folderu albo arkusza.</li></ol></div></section>
+
+<section class="band pow" id="znac"><div class="w dwa"><div><h2>Napisz, co chcesz zautomatyzować</h2><p>Jeszcze nie przyjmujemy zleceń. Twoje przykłady pomogą nam wybrać, od czego zacząć, a my damy znać, kiedy ruszymy.</p><p>Droższe narzędzia będzie można kupić w ratach i po ostatniej przejąć na własność.</p></div>
+<form class="wiad" data-temat="Czekam na Code" data-start="Cześć! Czekam na Komodrop Code.">
+<div class="pole"><label for="c-co">Co robisz ręcznie?</label><textarea id="c-co" rows="3" data-et="Czynność"></textarea></div><div class="pole"><label for="c-ile">Jak często?</label><input id="c-ile" type="text" data-et="Jak często" placeholder="Np. co poniedziałek"></div><div class="pole"><label for="c-wynik">Co chcesz mieć na końcu?</label><input id="c-wynik" type="text" data-et="Wynik"></div>
+<div class="cta" style="margin-top:0"><button class="btn">Otwórz w poczcie</button><button class="btn2 kopiuj" type="button">Kopiuj wiadomość</button></div>
+<p class="stan" role="status"></p></form></div></section>
+</main>
+<footer><div class="w"><p>Komodrop Studio · Trzebiatów</p><p><a href="mailto:kontakt@komodrop.pl">kontakt@komodrop.pl</a></p><p><a href="https://komodrop.pl">Grupa Komodrop</a></p></div></footer>
+<script src="assets/projekt.js"></script>
+<script src="assets/code.js"></script>
+</body>
+</html>

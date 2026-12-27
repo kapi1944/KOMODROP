@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bon podarunkowy · Komodrop Studio</title>
+<meta name="description" content="Bon na usługę lub wybraną kwotę, z własną dedykacją, ważny 2 lata.">
+<meta name="theme-color" content="#B7CB92">
+<link rel="canonical" href="https://studio.komodrop.pl/bon.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="pl_PL"><meta property="og:url" content="https://studio.komodrop.pl/bon.html">
+<meta property="og:title" content="Bon podarunkowy · Komodrop Studio"><meta property="og:description" content="Bon na usługę lub wybraną kwotę, z własną dedykacją, ważny 2 lata.">
+<meta property="og:image" content="https://studio.komodrop.pl/assets/og-STU.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/znaki/ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header class="top"><div class="w">
+<a class="logo" href="index.html"><img src="assets/znaki/poziome.svg" alt="Komodrop Studio, strona główna" width="175" height="48"></a>
+<button id="menu" class="btn2 maly" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Menu"><a href="nagranie-wokalu.html">Wokal</a><a href="miks-i-mastering.html">Miks</a><a href="produkcja.html">Cały utwór</a><a href="lektor-i-podcasty.html">Lektor i podcasty</a><a href="bon.html" aria-current=page>Bon</a><a href="uwagi.html">Uwagi do utworu</a></nav>
+</div></header>
+<main id="tresc">
+
+<section class="band"><div class="w"><h1 style="max-width:16ch">Bon podarunkowy do Komodrop Studio</h1><p class="lead" style="max-width:52ch">Wybierz usługę albo kwotę i wpisz dedykację. Gotowy bon wyślemy mailem po potwierdzeniu zamówienia. Jest ważny 2 lata.</p>
+<div class="dwa" style="margin-top:clamp(28px,4vw,56px)">
+<form class="wiad" id="bon-form" data-temat="Bon podarunkowy" data-start="Cześć! Chcę zamówić bon.">
+<div class="pole"><label for="b-dla">Dla kogo?</label><input id="b-dla" type="text" data-et="Dla" placeholder="Np. Ola" maxlength="40"></div><div class="pole"><label for="b-od">Od kogo?</label><input id="b-od" type="text" data-et="Od" maxlength="40" data-imie></div><div class="pole"><label for="b-co">Co jest w prezencie?</label><select id="b-co"><option value="nagranie">Nagranie wokalu</option><option value="miks">Miks utworu</option><option value="utwor">Cały utwór</option><option value="kwota">Wybrana kwota</option></select></div><div class="pole" id="b-kwp" hidden><label for="b-kw">Kwota w złotych</label><input type="number" inputmode="numeric" id="b-kw" min="1" step="10"></div><div class="pole" id="b-hp"><label for="b-h">Ile godzin?</label><select id="b-h"><option value="1">1 godzina</option><option value="2" selected>2 godziny</option><option value="3">3 godziny</option><option value="4">4 godziny</option><option value="5">5 godzin</option><option value="6">6 godzin</option></select></div><div class="pole"><label for="b-ded">Dedykacja</label><textarea id="b-ded" rows="3" data-et="Dedykacja" placeholder="Np. Koniec wymówek. Refren masz już przećwiczony." maxlength="160"></textarea></div>
+<div class="cta" style="margin-top:0"><button class="btn wyslij">Otwórz w poczcie</button><button class="btn2 kopiuj" type="button">Kopiuj wiadomość</button></div>
+<p class="stan" role="status"></p></form>
+<div><div class="bon" id="bon" aria-live="polite"><div class="wz"></div><div class="tr"><small>Bon podarunkowy dla</small><strong id="p-dla">Imię</strong><p class="ded" id="p-ded"></p><div class="dol"><span><span id="p-co"></span><br><small id="p-od"></small><small style="display:block;font-weight:400">Ważny 2 lata od wystawienia</small></span><img src="assets/znaki/poziome.svg" alt="Komodrop Studio" width="118" height="32"></div></div></div><p id="b-cena" style="margin-top:18px"></p></div></div></div></section>
+</main>
+<footer><div class="w"><p>Komodrop Studio · Trzebiatów</p><p><a href="mailto:kontakt@komodrop.pl">kontakt@komodrop.pl</a></p><p><a href="https://komodrop.pl">Grupa Komodrop</a></p></div></footer>
+<script src="assets/zgloszenia.js"></script>
+<script src="assets/studio.js"></script>
+</body>
+</html>

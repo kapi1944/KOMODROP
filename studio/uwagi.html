@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uwagi do utworu · Komodrop Studio</title>
+<meta name="description" content="Zatrzymaj utwór w konkretnej sekundzie i dopisz, co zmienić. Plik zostaje w Twojej przeglądarce.">
+<meta name="theme-color" content="#B7CB92">
+<link rel="canonical" href="https://studio.komodrop.pl/uwagi.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="pl_PL"><meta property="og:url" content="https://studio.komodrop.pl/uwagi.html">
+<meta property="og:title" content="Uwagi do utworu · Komodrop Studio"><meta property="og:description" content="Zatrzymaj utwór w konkretnej sekundzie i dopisz, co zmienić. Plik zostaje w Twojej przeglądarce.">
+<meta property="og:image" content="https://studio.komodrop.pl/assets/og-STU.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/znaki/ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header class="top"><div class="w">
+<a class="logo" href="index.html"><img src="assets/znaki/poziome.svg" alt="Komodrop Studio, strona główna" width="175" height="48"></a>
+<button id="menu" class="btn2 maly" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Menu"><a href="nagranie-wokalu.html">Wokal</a><a href="miks-i-mastering.html">Miks</a><a href="produkcja.html">Cały utwór</a><a href="lektor-i-podcasty.html">Lektor i podcasty</a><a href="bon.html">Bon</a><a href="uwagi.html" aria-current=page>Uwagi do utworu</a></nav>
+</div></header>
+<main id="tresc">
+
+<section class="band"><div class="w"><h1 style="max-width:18ch">Dodaj uwagi do swojego utworu</h1><p class="lead" style="max-width:56ch">Otwórz wersję, którą od nas masz, i dopisz uwagi przy konkretnych sekundach. Plik nie jest nigdzie wysyłany, zostaje w Twojej przeglądarce.</p>
+<div class="ciemny" id="uwagi" data-probka="assets/audio/probka-test-po.mp3" style="margin-top:32px"><div class="ster" style="margin:0"><label class="plik" for="plik"><input type="file" id="plik" accept="audio/*,.wav,.mp3,.flac,.m4a">Otwórz plik z utworem</label><span id="nazwa">Teraz gra próbka testowa</span></div>
+<div class="os"><canvas aria-hidden="true"></canvas><div class="punkty"></div></div><input type="range" min="0" max="1000" value="0" aria-label="Pozycja w utworze"><div class="ster"><button class="btn graj" type="button">Odtwórz</button><button class="btn2" type="button" id="dodaj">Dodaj uwagę w 0:00</button><span class="czas">0:00</span></div><p class="stan" role="status"></p></div></div></section>
+<section class="band pow"><div class="w dwa"><div><h2>Twoje uwagi</h2><p id="pusto">Lista jest pusta. Zatrzymaj utwór i dodaj pierwszą uwagę.</p><ul class="uwagi" id="lista"></ul></div>
+<div><h2>Wyślij uwagi</h2><p>Siedem rund poprawek masz w cenie. Zbierz w jednej wiadomości wszystko, co chcesz zmienić w tej wersji.</p><form class="wiad" data-temat="Uwagi do utworu" data-start="Cześć! Oto moje uwagi.">
+<div class="pole"><label for="u-tyt">Tytuł utworu</label><input id="u-tyt" type="text" data-et="Tytuł"></div><div class="pole"><label for="u-zost">Co ma zostać bez zmian?</label><textarea id="u-zost" rows="3" data-et="Bez zmian" placeholder="Np. oddech przed drugim refrenem."></textarea></div>
+<div class="cta" style="margin-top:0"><button class="btn wyslij">Otwórz w poczcie</button><button class="btn2 kopiuj" type="button">Kopiuj wiadomość</button></div>
+<p class="stan" role="status"></p></form><p class="drobne">Zamknięcie strony usuwa listę, więc wyślij ją od razu albo skopiuj.</p></div></div></section>
+</main>
+<footer><div class="w"><p>Komodrop Studio · Trzebiatów</p><p><a href="mailto:kontakt@komodrop.pl">kontakt@komodrop.pl</a></p><p><a href="https://komodrop.pl">Grupa Komodrop</a></p></div></footer>
+<script src="assets/zgloszenia.js"></script>
+<script src="assets/studio.js"></script>
+</body>
+</html>

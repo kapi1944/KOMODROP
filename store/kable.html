@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kable audio na zamówienie · Komodrop Store</title>
+<meta name="description" content="Ułóż własny kabel audio: długość, wtyki, kolor, materiał i rodzaj połączenia.">
+<meta name="theme-color" content="#4D2A0E">
+<link rel="canonical" href="https://store.komodrop.pl/kable.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="pl_PL"><meta property="og:url" content="https://store.komodrop.pl/kable.html">
+<meta property="og:title" content="Kable audio na zamówienie · Komodrop Store"><meta property="og:description" content="Ułóż własny kabel audio: długość, wtyki, kolor, materiał i rodzaj połączenia.">
+<meta property="og:image" content="https://store.komodrop.pl/assets/og-STO.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/znaki/ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header class="top"><div class="w">
+<a class="logo" href="index.html"><img src="assets/znaki/poziome.svg" alt="Komodrop Store, strona główna" width="175" height="48"></a>
+<button id="menu" class="btn2 maly" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Menu"><a href="index.html#oferta">Produkty</a><a href="index.html#opakowania">Opakowania</a><a href="kable.html" aria-current=page>Kable na zamówienie</a><a href="tapety.html">Tapety</a><a href="index.html#dostep">Wcześniejszy dostęp</a></nav>
+</div></header>
+<main id="tresc">
+<section class="band"><div class="w"><p class="budowa">W przygotowaniu</p><div class="kabtop"><h1>Kabel wykonany na Twoje zamówienie</h1><p class="lead">Wybierz długość, wtyki, kolor i materiał. Zamówienia jeszcze nie ruszyły, ale możesz już ułożyć swój kabel i wysłać go nam z pytaniem.</p></div></div></section>
+
+<section class="band jasny kreator" id="kreator"><div class="w">
+<div class="kabel" id="kabel" role="img" aria-label="Podgląd kabla"></div>
+<div class="konce"><p id="k-opisA"></p><p id="k-opisD"></p><p id="k-opisB"></p></div>
+<div class="opcjek">
+<div class="pole"><label for="k-a">Pierwszy wtyk</label><select id="k-a"></select></div>
+<div class="pole"><label for="k-b">Drugi wtyk</label><select id="k-b"></select></div>
+<div class="pole"><label for="k-dl">Długość w centymetrach</label><input id="k-dl" type="number" inputmode="numeric" min="10" step="5" value="300"></div>
+<div><p class="et" id="e-mi">Jak mierzymy długość</p><div class="ab" role="group" aria-labelledby="e-mi" id="k-mi"><button type="button" data-v="n" aria-pressed="true">Sam przewód</button><button type="button" data-v="k" aria-pressed="false">Z wtykami</button></div></div>
+<div><p class="et" id="e-ma">Materiał</p><div class="ab" role="group" aria-labelledby="e-ma" id="k-ma"><button type="button" data-v="g" aria-pressed="true">Gumowany</button><button type="button" data-v="o" aria-pressed="false">W oplocie</button></div></div>
+<div><p class="et" id="e-ek">Ekranowanie</p><div class="ab" role="group" aria-labelledby="e-ek" id="k-ek"><button type="button" data-v="1" aria-pressed="true">Tak</button><button type="button" data-v="0" aria-pressed="false">Nie</button></div></div>
+<div><p class="et" id="e-po">Połączenie</p><div class="ab" role="group" aria-labelledby="e-po" id="k-po"><button type="button" data-v="s" aria-pressed="true">Symetryczne</button><button type="button" data-v="n" aria-pressed="false">Niesymetryczne</button></div></div>
+<div class="szer"><p class="et" id="e-kk">Kolor przewodu</p><div class="zakl" role="group" aria-labelledby="e-kk" id="k-ko"></div></div>
+</div><p class="stan" id="k-rada" role="status"></p></div></section>
+
+<section class="band" id="zapytaj"><div class="w dwa"><div><h2>Twój kabel</h2><ul class="lista" id="k-lista"></ul></div>
+<div><h2>Zapytaj o wykonanie</h2><p>Odpiszemy, czy możemy zrobić taki kabel, ile będzie kosztował i kiedy będzie gotowy. Schemat połączenia potwierdzimy z Tobą przed rozpoczęciem pracy.</p><form class="wiad" data-temat="Store: kabel na zamówienie" data-start="Cześć! Chcę zapytać o kabel na zamówienie.">
+<input type="hidden" id="k-tresc" data-et="Mój kabel"><div class="pole"><label for="k-do">Do czego będzie służył?</label><input id="k-do" type="text" data-et="Zastosowanie" placeholder="Np. mikrofon do interfejsu"></div><div class="pole"><label for="k-uw">Coś jeszcze?</label><textarea id="k-uw" rows="3" data-et="Uwagi"></textarea></div>
+<div class="cta" style="margin-top:0"><button class="btn">Otwórz w poczcie</button><button class="btn2 kopiuj" type="button">Kopiuj wiadomość</button></div>
+<p class="stan" role="status"></p></form></div></div></section>
+
+</main>
+<footer><div class="w"><p>Komodrop Studio · Trzebiatów</p><p><a href="mailto:kontakt@komodrop.pl">kontakt@komodrop.pl</a></p><p><a href="https://komodrop.pl">Grupa Komodrop</a></p></div></footer>
+<script src="assets/projekt.js"></script>
+<script src="assets/kable.js"></script>
+</body>
+</html>

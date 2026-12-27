@@ -11,3 +11,7 @@
 
 # Pliki robocze
 tmp/
+
+# Zgloszenia i pliki klientow z formularza Studio
+studio/dane/*
+!studio/dane/.htaccess
