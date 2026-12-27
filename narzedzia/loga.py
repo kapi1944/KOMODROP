@@ -142,9 +142,9 @@ def og_html(b, tok, tresci):
     kafel = k[{'STU': 'tlo', 'FIL': 'tlo', 'STO': 'akcent', 'ACA': 'akcent'}.get(b, 'powierzchnia')]
     kreska = k[{'STU': 'tekst', 'FIL': 'drugiAkcent'}.get(b, 'akcent')]
     margines = {'ACA': 12, 'STU': 20}.get(b, 44)
-    sygnet = plik_znaku(f'{b}-L-sygnet-podstawowy').read_text('utf-8')
-    if b == 'ACA':   # na błękitnym kaflu czapka jest granatowa
-        sygnet = re.sub(r'<path\b[^>]*/>', lambda m: m[0].replace(k['akcent'], k['tlo']), sygnet, count=1)
+    # kafel Store i Academy ma jaśniejszy kolor projektu, więc leży na nim znak w wersji na to tło
+    wersja = 'jasniejsze-tlo' if b in ('STO', 'ACA') else 'podstawowy'
+    sygnet = plik_znaku(f'{b}-L-sygnet-{wersja}').read_text('utf-8')
     kod = tresci['wzory']['wybor'][b][0]
     wzor = (ZR / 'wzory' / b / f'{kod}-A.svg').read_text('utf-8')
     polozenie = f"0 0/{tok['marki'][b]['kafelki'][kod]['bokPx'] * .9}px"

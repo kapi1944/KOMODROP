@@ -1,5 +1,20 @@
 # Komodrop · rejestr zmian
 
+## Wydanie 2027.7 · 27 grudnia 2026
+
+**Trzy wersje tła dla każdego znaku (decyzja właściciela)**
+- Każdy z siedmiu znaków ma trzy zatwierdzone wersje na kolorach własnej palety: główne tło, jaśniejszy kolor projektu i najjaśniejszy kolor palety. Kolory są w tokens.json (marki, tla).
+- Nowe pliki: ciemne-tlo i jasniejsze-tlo we wszystkich poziomach i układach. Plik jasne-tlo ma nowe kolory. Razem 63 pliki na markę zamiast 45.
+- Oko jest złote (#E8B84A) na każdym tle i zawsze styka się z ciemnym kolorem. Komodrop, Code i Webs mają na jasnych tłach ciemną obwódkę w obrysie oka, a Studio na ciemnym tle ma obwódkę #090E01.
+- Store na brązie ma złotą ramkę wokół torby, także w wariancie podstawowym.
+- Films na krwistej czerwieni: rama #400404, źrenica #1C0405.
+- Wariant podstawowy zostaje na kolorze tła marki. W Studio jest to szałwia, więc podstawowy jest tam taki sam jak jasniejsze-tlo.
+
+**Grubsze fale w znaku grupy (decyzja właściciela)**
+- Poziomy L i M: kreska 5,8 j. zamiast 4,7 j., we wszystkich wariantach i w mikrowzorach. Poziom S bez zmian (7 j.).
+- Fale wewnętrzne: promień 37,5 zamiast 38,5, kąty bez zmian. Oko, źrenica i blik bez zmian.
+- PDF-y księgi i katalogu mają jeszcze poprzednią kreskę.
+
 ## Wydanie 2027.6 · 25 grudnia 2026
 
 **Studio i Store jak na obrazkach podglądu linku (decyzja właściciela)**
