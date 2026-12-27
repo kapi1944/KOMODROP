@@ -1,0 +1,20 @@
+name: Loga zgodne z księgą
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  sprawdz:
+    runs-on: ubuntu-latest
+    steps:
+      # Repozytorium używa skrótów SHA-256, których nie pobiera actions/checkout, stąd zwykłe klonowanie.
+      - name: Pobierz gałąź
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOZYTORIUM: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+          GALAZ: ${{ github.head_ref || github.ref_name }}
+        run: gh repo clone "$REPOZYTORIUM" repo -- --depth 1 --branch "$GALAZ"
+      - name: Porównaj loga ze znakami z księgi
+        run: python3 repo/narzedzia/loga.py --sprawdz
