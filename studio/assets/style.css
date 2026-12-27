@@ -101,6 +101,11 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 .cennik th b{display:block;font-size:18px}
 .cennik td{padding-left:20px}
 .cennik+.cennik{margin-top:40px}
+.hero:has(.pakiety){align-items:start}
+.pakiety .zakl{margin-top:20px;display:grid;grid-template-columns:repeat(4,1fr)}.pakiety .zakl button{padding:0 6px}
+.pakiet{margin-top:26px}.pakiet h3{font-size:22px;margin:0}.pakiet .wynik{margin:8px 0 18px}
+.pakiet .lista li{padding:12px 0}.pakiet .lista b{font-size:18px}.pakiet .cta{margin-top:16px}
+@media(max-width:560px){.pakiety .zakl{grid-template-columns:1fr 1fr}.pakiet .btn{width:100%}}
 .zasady{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
 .zasady strong{display:block;font:700 clamp(44px,5.4vw,76px)/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;margin-bottom:12px}
 .zasady p{margin:0}
