@@ -9,10 +9,10 @@ Wydanie 2027.4. Strona jest statyczna i publikowana przez GitHub Pages.
 | Katalog | Strona | Stan |
 | --- | --- | --- |
 | `studio/` | Komodrop Studio | cennik, kalendarz, formularz z plikami |
-| `store/` | Komodrop Store | darmowe tapety z licencją |
+| `store/` | Komodrop Store | zapowiedź produktów premium, podstrona z tapetami |
 | `webs/` | Komodrop Webs | przykłady, suwak przed i po, cennik, raty z wykupem |
 | `films/` | Komodrop Films | montaż z nagrań klienta |
-| `academy/` | Komodrop Academy | w przygotowaniu |
+| `academy/` | Komodrop Academy | w przygotowaniu, kursy produkcji muzycznej |
 | `code/` | Komodrop Code | w przygotowaniu |
 
 Każdy katalog zawiera wszystkie swoje zasoby, więc można go wgrać w całości do katalogu subdomeny. Bez PHP wszystkie formularze otwierają pocztę z gotową treścią.

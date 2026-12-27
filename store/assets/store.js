@@ -20,7 +20,7 @@ lw.append(...WZORY.map(w=>{const li=document.createElement('li');li.innerHTML=`<
  li.firstChild.addEventListener('click',()=>{const k=klucz(w),i=Z.findIndex(z=>z.id===k);i<0?Z.push({id:k,w,...st}):Z.splice(i,1);zmiana()});return li}));
 function podglad(){lw.classList.toggle('kom',st.urz==='k');
  [...lw.children].forEach((li,i)=>{const w=WZORY[i],b=li.firstChild,jest=Z.some(z=>z.id===klucz(w));b.setAttribute('aria-pressed',jest);
-  b.querySelector('.ek').style.backgroundImage=tlo(w,st.kol);b.querySelector('img').hidden=st.zn==='0';b.querySelector('.op span:last-child').textContent=jest?'w zestawie':'0,00\u00a0zł'})}
+  b.querySelector('.ek').style.backgroundImage=tlo(w,st.kol);b.querySelector('img').hidden=st.zn==='0';b.querySelector('.op span:last-child').textContent=jest?'wybrana':''})}
 for(const g of ['urz','kol','zn']){const b=$$('button',$(g));b.forEach(x=>x.addEventListener('click',()=>{st[g]=x.dataset.v;b.forEach(y=>y.setAttribute('aria-pressed',y===x));podglad()}))}
 
 function zmiana(){
@@ -30,7 +30,7 @@ function zmiana(){
   b.addEventListener('click',()=>{Z=Z.filter(y=>y!==z);zmiana()});return li}));
  const o=Z.slice(-3),R=[[0],[-7,7],[-11,0,11]][o.length-1]||[];
  $('srodek').replaceChildren(...o.map((z,i)=>{const e=document.createElement('i');if(z.urz==='k')e.className='k';e.style.backgroundImage=tlo(z.w,z.kol);e.style.setProperty('--r',R[i]+'deg');e.style.setProperty('--y',(R[i]?8:0)+'px');return e}));
- $('torbastan').textContent=Z.length?`W torbie: ${sztuk(Z.length)}, razem 0,00\u00a0zł.`:'Torba czeka na pierwszy wzór.';
+ $('torbastan').textContent=Z.length?`W torbie: ${sztuk(Z.length)}.`:'Torba jest pusta.';
 }
 
 /* rysowanie plików w przeglądarce */

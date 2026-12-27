@@ -60,6 +60,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 }
 @media(max-width:560px){.logo img{height:40px}.zakl button,.ab button{padding:0 14px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.pod-h{margin:clamp(36px,5vw,64px) 0 .3em}
 :root{--bg:#B7CB92;--pow:#E9F0D7;--lin:#859C60;--sec:#3F5424;--ink:#263612;--acc:#263612;--bp:#263612;--bn:#E9F0D7;color-scheme:light}
 .ciemny{background:#090E01;color:#E9F0D7;--bg:#090E01;--pow:#090E01;--ink:#E9F0D7;--bp:#E0C16C;--bn:#090E01;--lin:#536A36;--acc:#E0C16C;--sec:#B7CB92;border-radius:28px;padding:clamp(20px,3vw,40px);color-scheme:dark}
 .ciemny h2{font-size:26px;margin-bottom:8px}
