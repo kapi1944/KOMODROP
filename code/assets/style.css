@@ -12,7 +12,6 @@ a{color:inherit;text-underline-offset:.2em}
 img,svg{max-width:100%;display:block}
 .w{max-width:1240px;margin:0 auto}
 .band{padding:clamp(44px,6vw,88px) max(5vw,18px)}
-.pow{background:var(--pow)}
 .lead{font-size:clamp(18px,1.5vw,21px);line-height:1.45;margin:1.1em 0 0}
 .drobne{font-size:15px;margin:14px 0 0;color:var(--sec)}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:20;background:var(--bp);color:var(--bn);padding:10px}
@@ -44,7 +43,6 @@ label,.et{display:block;font-weight:700;margin:0 0 8px}
 .pole{margin-bottom:18px}
 textarea,select,input[type=text],input[type=url]{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:2px solid var(--lin);background:var(--pow);font-size:16px}
 textarea{resize:vertical;line-height:1.5;display:block}
-.pow textarea,.pow select,.pow input[type=text],.pow input[type=url]{background:var(--bg)}
 input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--acc)}
 .stan{min-height:1.6em;margin:10px 0 0;font-size:15px}
 .lista{list-style:none;padding:0;margin:0}
@@ -74,7 +72,6 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 .kal-s [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 /* wysyłka */
 .wiad input[type=email],.pole input[type=number],.pole input[type=date],.wiad input[type=file]{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:2px solid var(--lin);background:var(--pow);font-size:16px}
-.pow .wiad input[type=email],.pow .pole input[type=number],.pow .wiad input[type=file]{background:var(--bg)}
 .zgoda{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;font-weight:400;margin-bottom:18px}
 .zgoda input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--acc)}
 .pulapka{position:absolute;left:-9999px}
@@ -100,5 +97,25 @@ main .ster{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24
 .akcent{background:#FF8A28;color:#202327;--ink:#202327;--acc:#202327}
 .licz{align-items:center}.wynik{margin:0}.wynik strong{display:block;font:700 clamp(64px,11vw,160px)/.9 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em;white-space:nowrap}
 .wynik span{display:block;margin-top:14px;font-size:19px}
+/* oferta */
+#oferta h2{font-size:clamp(34px,4.6vw,62px);margin-bottom:.7em}
+.kat{font-size:clamp(28px,3.2vw,42px);line-height:1.1;letter-spacing:-.015em;margin-bottom:28px;color:var(--acc)}
+.karty{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px}
+.karty svg,.gra svg{display:block;width:100%;height:auto;background:#202327;border-radius:12px}
+.karty svg{margin-bottom:16px}
+.karty b{display:block;font:700 20px/1.25 "Bricolage Grotesque",sans-serif;margin-bottom:4px}
+.gra{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px clamp(28px,4vw,56px);align-items:center}
+.gra h3{font-size:clamp(26px,2.6vw,34px);color:var(--ink);margin-bottom:12px}.gra p{margin:0;font-size:19px}
+@media(max-width:900px){.karty{grid-template-columns:repeat(2,minmax(0,1fr))}.gra{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.karty{grid-template-columns:minmax(0,1fr);gap:22px}.karty li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:start}.karty svg{margin:0}}
 
 @media(max-width:900px){.narz{grid-template-columns:minmax(0,1fr)}.opcje{grid-template-columns:1fr 1fr;align-self:auto}.narz textarea,#wyj{min-height:0}}
+
+/* tła sekcji */
+.band[class*=" t-"]{background:var(--bg);color:var(--ink)}
+.band.t-noc{--bg:#202327;--pow:#35393F;--lin:#605F5B;--sec:#FFF3E4;--ink:#FFF3E4;--acc:#FF8A28;--bp:#FF8A28;--bn:#202327;color-scheme:dark}
+.band.t-stal{--bg:#35393F;--pow:#202327;--lin:#605F5B;--sec:#FFF3E4;--ink:#FFF3E4;--acc:#FF8A28;--bp:#FF8A28;--bn:#202327;color-scheme:dark}
+.band.t-piasek{--bg:#A19A90;--pow:#FFF3E4;--lin:#605F5B;--sec:#202327;--ink:#202327;--acc:#202327;--bp:#202327;--bn:#FFF3E4;color-scheme:light}
+.band.t-krem{--bg:#FFF3E4;--pow:#FFF3E4;--lin:#A19A90;--sec:#605F5B;--ink:#202327;--acc:#202327;--bp:#202327;--bn:#FFF3E4;color-scheme:light}
+.band.t-grafit{--bg:#605F5B;--pow:#35393F;--lin:#A19A90;--sec:#FFF3E4;--ink:#FFF3E4;--acc:#FFF3E4;--bp:#FF8A28;--bn:#202327;color-scheme:dark}
+.band.t-pomarancz{--bg:#FF8A28;--pow:#FFF3E4;--lin:#202327;--sec:#202327;--ink:#202327;--acc:#202327;--bp:#202327;--bn:#FFF3E4;color-scheme:light}
