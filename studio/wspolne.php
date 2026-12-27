@@ -43,10 +43,14 @@ function limitPliku(): int {
     return $p > 0 ? min($u, max(0, $p - (1 << 20))) : $u;
 }
 
-/* Zajęte godziny: [ 'RRRR-MM-DD' => [17, 18] ]. Potwierdzone sesje i dni zablokowane ręcznie. */
+/* Bloki zajmowane przez termin. Dłuższa sesja ma przerwę gratis, więc zajmuje też następną godzinę. */
+function bloki(int $godzina, int $ile): array { return range($godzina, $godzina + $ile - 1 + ($ile >= ustawienia()['przerwa_od'] ? 1 : 0)); }
+function cena(int $ile): int { $u = ustawienia(); return (int) round($ile * $u['stawka'] * (100 - ($u['rabaty'][$ile] ?? 0)) / 100); }
+
+/* Zajęte godziny: [ 'RRRR-MM-DD' => [17, 18] ]. Potwierdzone terminy każdego rodzaju i dni zablokowane ręcznie. */
 function zajete(): array {
     $t = czytaj('terminy'); $z = [];
-    foreach ($t['sesje'] ?? [] as $s) for ($i = 0; $i < $s['ile']; $i++) $z[$s['data']][] = $s['godzina'] + $i;
+    foreach ($t['sesje'] ?? [] as $s) $z[$s['data']] = array_merge($z[$s['data']] ?? [], bloki($s['godzina'], $s['ile']));
     foreach ($t['dni'] ?? [] as $d) $z[$d] = range(0, 29);
     return $z;
 }
@@ -56,7 +60,8 @@ function wolny(string $data, int $godzina, int $ile): bool {
     $dzis = new DateTimeImmutable('today');
     if ($d <= $dzis || $d > $dzis->modify("+{$u['dni_naprzod']} days")) return false;
     if (!in_array($godzina, $u['godziny'][(int) $d->format('N')] ?? [], true)) return false;
-    return !array_intersect(range($godzina, $godzina + $ile - 1), zajete()[$data] ?? []);
+    if ($godzina + $ile > $u['koniec']) return false;
+    return !array_intersect(bloki($godzina, $ile), zajete()[$data] ?? []);
 }
 function dataSlownie(string $data): string {
     $d = new DateTimeImmutable($data);
@@ -66,14 +71,21 @@ function dataSlownie(string $data): string {
 }
 function godzin(int $n): string { return $n === 1 ? '1 godzina' : ($n < 5 ? "$n godziny" : "$n godzin"); }
 
-function wyslijMail(string $do, string $temat, string $tresc, string $odpowiedz = ''): bool {
+function wyslijMail(string $do, string $temat, string $tresc, string $odpowiedz = '', string $marka = 'Komodrop Studio'): bool {
     $u = ustawienia(); $czysty = fn(string $s) => preg_replace('/[\r\n]+/', ' ', $s);
-    $n = ['From' => mb_encode_mimeheader('Komodrop Studio') . " <{$u['email']}>", 'MIME-Version' => '1.0', 'Content-Type' => 'text/plain; charset=UTF-8', 'Content-Transfer-Encoding' => 'base64'];
+    $n = ['From' => mb_encode_mimeheader($marka) . " <{$u['email']}>", 'MIME-Version' => '1.0', 'Content-Type' => 'text/plain; charset=UTF-8', 'Content-Transfer-Encoding' => 'base64'];
     if ($odpowiedz !== '') $n['Reply-To'] = $czysty($odpowiedz);
     return mail($czysty($do), mb_encode_mimeheader($czysty($temat)), chunk_split(base64_encode($tresc)), $n, '-f' . $u['email']);
+}
+
+/* Formularz ze strony Webs korzysta z tego samego kalendarza, więc jej adres może tu pytać. */
+function wpuscWebs(): void {
+    header('Vary: Origin');
+    if (($_SERVER['HTTP_ORIGIN'] ?? '') === ustawienia()['strona_webs']) header('Access-Control-Allow-Origin: ' . ustawienia()['strona_webs']);
 }
 
 function sprzataj(): void {
     $granica = time() - ustawienia()['dni_przechowywania'] * 86400;
     foreach (array_merge(glob(DANE . '/pliki/*') ?: [], glob(DANE . '/zgloszenie-*.php') ?: []) as $p) if (is_file($p) && filemtime($p) < $granica) unlink($p);
+    zBlokada(function () use ($granica) { $t = czytaj('terminy'); $t['sesje'] = array_values(array_filter($t['sesje'] ?? [], fn($s) => strtotime($s['data']) > $granica)); zapisz('terminy', $t); });
 }

@@ -61,6 +61,23 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 @media(max-width:560px){.logo img{height:40px}.zakl button,.ab button{padding:0 14px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .pod-h{margin:clamp(36px,5vw,64px) 0 .3em}
+/* kalendarz */
+.kal{max-width:520px}
+.kal-g{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.kal-g b{font:700 22px/1.2 "Bricolage Grotesque",sans-serif}
+.kal-d,.kal-s{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}
+.kal-d{font-size:15px;font-weight:700;margin-bottom:6px}
+.kal-s button{min-height:46px;border:2px solid var(--lin);border-radius:10px;background:transparent;padding:0;font-weight:700}
+.kal button:disabled{border-color:transparent;opacity:.45;cursor:default;font-weight:400;text-decoration:line-through}
+.kal .kal-g button:disabled{text-decoration:none}
+.kal-s button:not(:disabled):hover{border-color:var(--ink)}
+.kal-s [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+/* wysyłka */
+.wiad input[type=email],.pole input[type=number],.pole input[type=date],.wiad input[type=file]{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:2px solid var(--lin);background:var(--pow);font-size:16px}
+.pow .wiad input[type=email],.pow .pole input[type=number],.pow .wiad input[type=file]{background:var(--bg)}
+.zgoda{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;font-weight:400;margin-bottom:18px}
+.zgoda input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--acc)}
+.pulapka{position:absolute;left:-9999px}
 :root{--bg:#B7CB92;--pow:#E9F0D7;--lin:#859C60;--sec:#3F5424;--ink:#263612;--acc:#263612;--bp:#263612;--bn:#E9F0D7;color-scheme:light}
 .ciemny{background:#090E01;color:#E9F0D7;--bg:#090E01;--pow:#090E01;--ink:#E9F0D7;--bp:#E0C16C;--bn:#090E01;--lin:#536A36;--acc:#E0C16C;--sec:#B7CB92;border-radius:28px;padding:clamp(20px,3vw,40px);color-scheme:dark}
 .ciemny h2{font-size:26px;margin-bottom:8px}
@@ -89,23 +106,6 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 .zasady p{margin:0}
 .okruch{margin:0 0 20px;font-size:16px}
 .wynik{font:700 clamp(40px,5vw,64px)/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;margin:18px 0 8px}
-/* kalendarz */
-.kal{max-width:520px}
-.kal-g{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
-.kal-g b{font:700 22px/1.2 "Bricolage Grotesque",sans-serif}
-.kal-d,.kal-s{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}
-.kal-d{font-size:15px;font-weight:700;margin-bottom:6px}
-.kal-s button{min-height:46px;border:2px solid var(--lin);border-radius:10px;background:transparent;padding:0;font-weight:700}
-.kal button:disabled{border-color:transparent;opacity:.45;cursor:default;font-weight:400;text-decoration:line-through}
-.kal .kal-g button:disabled{text-decoration:none}
-.kal-s button:not(:disabled):hover{border-color:var(--ink)}
-.kal-s [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-/* wysyłka */
-.wiad input[type=email],.wiad input[type=file]{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:2px solid var(--lin);background:var(--pow);font-size:16px}
-.pow .wiad input[type=email],.pow .wiad input[type=file]{background:var(--bg)}
-.zgoda{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;font-weight:400;margin-bottom:18px}
-.zgoda input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--acc)}
-.pulapka{position:absolute;left:-9999px}
 /* uwagi */
 .os{position:relative;margin-top:12px}
 .os canvas{width:100%;height:150px;display:block}
@@ -131,3 +131,11 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 @media(max-width:560px){.bon{aspect-ratio:auto}
 .uwagi li{grid-template-columns:auto minmax(0,1fr)}.uwagi li .usun{grid-column:2;justify-self:start}
 .cennik .kw{font-size:19px;white-space:normal}}
+/* miejsca na zdjęcia */
+.zdj{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:18px}
+.zdj figure{margin:0;border:2px dashed var(--lin);border-radius:22px;background:var(--pow);display:grid;place-content:center;justify-items:center;text-align:center;padding:20px;min-height:230px}
+.pow .zdj figure{background:var(--bg)}
+.zdj figure:first-child{grid-row:1/3;min-height:480px}
+.zdj img{width:64px;opacity:.55;margin-bottom:14px}
+.zdj figcaption{font-size:16px;max-width:24ch;margin:0;min-height:0}.zdj figcaption b{display:block}
+@media(max-width:560px){.zdj{grid-template-columns:minmax(0,1fr)}.zdj figure:first-child{min-height:320px}}

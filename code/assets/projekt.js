@@ -12,7 +12,7 @@ const menu=$('menu'),nav=$('nav'),zamknij=()=>{nav.classList.remove('otw');menu.
 menu.addEventListener('click',()=>menu.setAttribute('aria-expanded',nav.classList.toggle('otw')));
 nav.addEventListener('click',zamknij);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('otw')){zamknij();menu.focus()}});
-$$('form.wiad').forEach(f=>{
+$$('form.wiad:not([data-serwer])').forEach(f=>{
  const stan=f.querySelector('.stan'),tresc=()=>[f.dataset.start,'',...$$('[data-et]',f).map(p=>[p.dataset.et,p.value.trim()]).filter(p=>p[1]).map(p=>p.join(': '))].join('\n');
  f.addEventListener('submit',e=>{e.preventDefault();location.href=`mailto:kontakt@komodrop.pl?subject=${encodeURIComponent(f.dataset.temat)}&body=${encodeURIComponent(tresc())}`;stan.textContent='Otwieramy Twoją pocztę. Jeśli nic się nie stało, skopiuj wiadomość i wyślij ją na kontakt@komodrop.pl.'});
  f.querySelector('.kopiuj').addEventListener('click',()=>kopiuj(tresc(),stan))});

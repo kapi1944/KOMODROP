@@ -1,7 +1,8 @@
 <?php
-/* Przyjmuje zgłoszenia ze strony: miks, sesję i pozostałe pytania. */
+/* Przyjmuje zgłoszenia ze strony Studio i prośby o rozmowę ze strony Webs. */
 require __DIR__ . '/wspolne.php';
 header('Content-Type: application/json; charset=utf-8');
+wpuscWebs();
 function koniec(int $kod, string $tekst, array $wiecej = []): void { http_response_code($kod); echo json_encode(['ok' => $kod === 200, 'tekst' => $tekst] + $wiecej, JSON_UNESCAPED_UNICODE); exit; }
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') koniec(405, 'Ten adres przyjmuje tylko formularze.');
@@ -13,14 +14,14 @@ $pole = function (string $n, int $max = 300): string { $v = $_POST[$n] ?? ''; re
 if ($pole('strona_www') !== '') koniec(200, 'Dziękujemy.');   // pole-pułapka, człowiek go nie widzi
 
 $temat = $pole('temat', 80); $imie = $pole('imie', 80); $email = $pole('email', 150);
-if (!in_array($temat, ['Nagranie wokalu', 'Miks: bezpłatne sprawdzenie plików', 'Cały utwór', 'Lektor lub podcast', 'Bon podarunkowy', 'Uwagi do utworu'], true)) koniec(422, 'Nie wiemy, czego dotyczy wiadomość. Odśwież stronę i spróbuj ponownie.');
+if (!in_array($temat, ['Nagranie wokalu', 'Miks: bezpłatne sprawdzenie plików', 'Cały utwór', 'Lektor lub podcast', 'Bon podarunkowy', 'Uwagi do utworu', 'Rozmowa o stronie'], true)) koniec(422, 'Nie wiemy, czego dotyczy wiadomość. Odśwież stronę i spróbuj ponownie.');
 if ($imie === '') koniec(422, 'Wpisz imię lub pseudonim.', ['pole' => 'imie']);
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) koniec(422, 'Sprawdź adres e-mail, bo na niego odpowiemy.', ['pole' => 'email']);
 if ($pole('zgoda') !== 'tak') koniec(422, 'Potwierdź, że znasz politykę prywatności.', ['pole' => 'zgoda']);
 
-$sesja = null;
-if ($temat === 'Nagranie wokalu') {
-    $sesja = ['data' => $pole('data', 10), 'godzina' => (int) $pole('godzina', 2), 'ile' => (int) $pole('ile', 1)];
+$sesja = null; $rozmowa = $temat === 'Rozmowa o stronie'; $marka = $rozmowa ? 'Komodrop Webs' : 'Komodrop Studio';
+if ($temat === 'Nagranie wokalu' || ($rozmowa && $pole('data') !== '')) {
+    $sesja = ['typ' => $rozmowa ? 'rozmowa' : 'sesja', 'data' => $pole('data', 10), 'godzina' => (int) $pole('godzina', 2), 'ile' => $rozmowa ? 1 : (int) $pole('ile', 1)];
     if ($sesja['ile'] < 1 || $sesja['ile'] > ustawienia()['blok_do']) koniec(422, 'Wybierz od 1 do 6 godzin.');
     if (!wolny($sesja['data'], $sesja['godzina'], $sesja['ile'])) koniec(409, 'Ten termin nie jest już wolny. Wybierz inny.', ['pole' => 'data']);
 }
@@ -58,7 +59,7 @@ try {
 $m = "$temat\nOd: $imie, $email\n"; if ($sesja) $m .= 'Termin: ' . dataSlownie($sesja['data']) . ", godz. {$sesja['godzina']}:00, " . godzin($sesja['ile']) . "\n";
 $m .= "\n$tresc\n";
 foreach ($pliki as $p) $m .= "\nPlik: {$p['nazwa']} (" . number_format($p['b'] / 1048576, 1, ',', '') . " MB)\n" . adresDecyzji('plik', "$id.{$p['id']}") . "\n";
-if ($sesja) $m .= "\nPotwierdź albo odrzuć termin:\n" . adresDecyzji('sesja', $id) . "\n\nZablokuj dni w kalendarzu:\n" . adresDecyzji('kalendarz') . "\n";
+if ($sesja) $m .= "\nPotwierdź albo odrzuć termin:\n" . adresDecyzji('sesja', $id) . "\n\nKalendarz, czyli zajęte terminy i dni wolne:\n" . adresDecyzji('kalendarz') . "\n";
 if (!wyslijMail(ustawienia()['email'], "$temat: $imie", $m, $email)) { error_log("Komodrop: mail nie wyszedł, zgłoszenie $id"); koniec(500, 'Zgłoszenie się zapisało, ale powiadomienie nie wyszło. Napisz też na ' . ustawienia()['email'] . '.'); }
-wyslijMail($email, 'Mamy Twoją wiadomość', "Cześć!\n\nTwoja wiadomość dotarła do Komodrop Studio. Temat: $temat.\n" . ($sesja ? 'Wybrany termin: ' . dataSlownie($sesja['data']) . ", godz. {$sesja['godzina']}:00. To jeszcze nie jest rezerwacja. Potwierdzimy ją osobnym mailem.\n" : "Odpiszemy na ten adres.\n") . "\nJeśli to nie Ty, zignoruj tę wiadomość.\n\nKomodrop Studio\n" . ustawienia()['strona']);
+wyslijMail($email, 'Mamy Twoją wiadomość', "Cześć!\n\nTwoja wiadomość dotarła do $marka. Temat: $temat.\n" . ($sesja ? 'Wybrany termin: ' . dataSlownie($sesja['data']) . ", godz. {$sesja['godzina']}:00. To jeszcze nie jest rezerwacja. Potwierdzimy ją osobnym mailem.\n" : "Odpiszemy na ten adres.\n") . "\nJeśli to nie Ty, zignoruj tę wiadomość.\n\n$marka\n" . ustawienia()[$rozmowa ? 'strona_webs' : 'strona'], '', $marka);
 koniec(200, $sesja ? 'Mamy Twoją propozycję. Termin będzie zarezerwowany, gdy potwierdzimy go mailem.' : 'Wiadomość dotarła. Odpiszemy na podany adres.');

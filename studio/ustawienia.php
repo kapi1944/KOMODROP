@@ -8,12 +8,17 @@ return [
     'email'   => 'kontakt@komodrop.pl',      // tu przychodzą zgłoszenia, z tego adresu wychodzą odpowiedzi
     'strona'  => 'https://studio.komodrop.pl', // adres tej strony, bez ukośnika na końcu
 
-    // Godziny rozpoczęcia sesji przepisane z formularza na poprzedniej stronie.
-    // Klucz to dzień tygodnia: 1 = poniedziałek, 7 = niedziela. Pusta lista oznacza dzień bez sesji.
-    'godziny' => array_fill(1, 7, [17, 18, 19, 20, 21]),
+    'strona_webs' => 'https://webs.komodrop.pl', // stąd przychodzą prośby o rozmowę do tego samego kalendarza
+
+    // Godziny, o których można zacząć. 1 = poniedziałek, 7 = niedziela. Pusta lista [] oznacza dzień wolny.
+    // Wspólne dla sesji w studiu, rozmów online i konsultacji.
+    'godziny' => array_fill(1, 5, range(17, 22)) + array_fill(6, 2, range(10, 22)),
+    'koniec' => 23,                 // o tej godzinie kończy się ostatni blok
     'dni_naprzod' => 60,            // jak daleko w przód można wybrać termin
 
     'stawka' => 80,                 // cena za godzinę nagrania
-    'blok_od' => 3, 'blok_do' => 6, // długość bloku ze zniżką
+    'blok_do' => 6,                 // najdłuższa sesja w godzinach
+    'rabaty' => [3 => 10, 4 => 10, 5 => 15, 6 => 15], // liczba godzin w jednym dniu => rabat w procentach
+    'przerwa_od' => 5,              // od tylu godzin jest gratis przerwa do 30 minut; następny blok zostaje wtedy wolny
     'dni_przechowywania' => 60,     // po tylu dniach pliki i zgłoszenia są usuwane
 ];

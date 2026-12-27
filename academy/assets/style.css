@@ -61,12 +61,29 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 @media(max-width:560px){.logo img{height:40px}.zakl button,.ab button{padding:0 14px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .pod-h{margin:clamp(36px,5vw,64px) 0 .3em}
+/* kalendarz */
+.kal{max-width:520px}
+.kal-g{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.kal-g b{font:700 22px/1.2 "Bricolage Grotesque",sans-serif}
+.kal-d,.kal-s{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}
+.kal-d{font-size:15px;font-weight:700;margin-bottom:6px}
+.kal-s button{min-height:46px;border:2px solid var(--lin);border-radius:10px;background:transparent;padding:0;font-weight:700}
+.kal button:disabled{border-color:transparent;opacity:.45;cursor:default;font-weight:400;text-decoration:line-through}
+.kal .kal-g button:disabled{text-decoration:none}
+.kal-s button:not(:disabled):hover{border-color:var(--ink)}
+.kal-s [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+/* wysyłka */
+.wiad input[type=email],.pole input[type=number],.pole input[type=date],.wiad input[type=file]{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:2px solid var(--lin);background:var(--pow);font-size:16px}
+.pow .wiad input[type=email],.pow .pole input[type=number],.pow .wiad input[type=file]{background:var(--bg)}
+.zgoda{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;font-weight:400;margin-bottom:18px}
+.zgoda input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--acc)}
+.pulapka{position:absolute;left:-9999px}
 :root{--bg:#071630;--pow:#142D50;--lin:#3B618A;--sec:#9ED4FF;--ink:#EAF4FF;--acc:#9ED4FF;--bp:#9ED4FF;--bn:#071630;color-scheme:dark}
 main .ster{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
 .webtop{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(18px,5vw,72px);align-items:end}
 .kroki{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.kroki li{padding:20px 24px 0 0;border-top:4px solid var(--lin);font-size:18px;position:relative}
-.kroki li::before{content:"";position:absolute;top:-10px;left:0;width:16px;height:16px;border-radius:50%;background:var(--acc)}
+.kroki>*{padding:20px 24px 0 0;border-top:4px solid var(--lin);font-size:18px;position:relative}
+.kroki>*::before{content:"";position:absolute;top:-10px;left:0;width:16px;height:16px;border-radius:50%;background:var(--acc)}
 .kroki b{display:block;font:700 24px/1.2 "Bricolage Grotesque",sans-serif;margin-bottom:8px}
 .budowa{display:inline-block;margin:0 0 18px;padding:6px 14px;border-radius:9px;background:var(--pow);color:var(--sec);font-weight:700}
 @media(max-width:900px){.webtop,.kroki{grid-template-columns:minmax(0,1fr)}.kroki{row-gap:30px}.webtop .lead{margin-top:0}}
@@ -76,6 +93,7 @@ main .ster{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24
 .tor{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;align-items:center}
 .tor>b{font:700 20px/1.2 "Bricolage Grotesque",sans-serif}
 .tor>div{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:6px}
+.pow .tor button:nth-child(8n+1),.pow .tor button:nth-child(8n+2),.pow .tor button:nth-child(8n+3),.pow .tor button:nth-child(8n+4){background:var(--bg)}.pow .tor button[aria-pressed=true]{background:var(--acc)!important}
 .tor button{height:58px;padding:0;border:2px solid var(--lin);border-radius:9px;background:transparent}
 .tor button:nth-child(8n+1),.tor button:nth-child(8n+2),.tor button:nth-child(8n+3),.tor button:nth-child(8n+4){background:var(--pow)}
 .tor button:hover{border-color:var(--ink)}
@@ -83,3 +101,4 @@ main .ster{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24
 .tor button.teraz{outline:3px solid var(--ink);outline-offset:1px}
 .tempo{max-width:420px;margin-top:24px}.tempo label{margin:0}
 @media(max-width:700px){.tor{grid-template-columns:minmax(0,1fr);gap:8px}.tor>div{grid-template-columns:repeat(8,minmax(0,1fr))}.tor button{height:44px}}
+.sposoby>*{padding-top:18px}.sposoby>*::before{display:none}
