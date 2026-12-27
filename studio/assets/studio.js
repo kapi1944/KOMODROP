@@ -42,7 +42,7 @@ if(gl){
  const ob=$('.obsada',gl),b=$$('button',ob),G=$$('.glos',gl),spokoj=matchMedia('(prefers-reduced-motion:reduce)').matches,stopy=[];
  const pokaz=i=>{wcisk(b,b[i]);G.forEach((x,j)=>x.hidden=j!==i)};
  ob.hidden=false;b.forEach((x,i)=>x.addEventListener('click',()=>{stopy.forEach(f=>f());pokaz(i)}));pokaz(0);
- $$('[data-wybor]',gl).forEach(a=>a.addEventListener('click',()=>{const n=a.dataset.wybor;const s=$('#l-glos');s.selectedIndex=[...s.options].findIndex(o=>o.text.replace(/\s/g,' ')===n);$('#l-co').value=/^(narrator|głos reklamowy)$/.test(n)?'nagranie lektorskie':'dubbing lub głos postaci'}));
+ $$('[data-wybor]',gl).forEach(a=>a.addEventListener('click',()=>{const n=a.dataset.wybor;const s=$('#l-glos');s.selectedIndex=[...s.options].findIndex(o=>o.text.replace(/\s/g,' ')===n);$('#l-co').value=/^(narrator|głos reklamowy)$/.test(n)?'nagranie lektorskie':'dubbing lub głos postaci';$('#l-co').dispatchEvent(new Event('change'))}));
  G.filter(x=>x.dataset.src).forEach(x=>{
   const a=new Audio(x.dataset.src),graj=$('.graj',x),poz=$('[type=range]',x),czas=$('.czas',x),st=$('.stan',x),u=$('.usta',x);let ctx,an,dane,raf;a.preload='metadata';
   const post=()=>{poz.value=a.currentTime/(a.duration||1)*1000;czas.textContent=fmt(a.currentTime)};
@@ -52,6 +52,15 @@ if(gl){
   graj.addEventListener('click',async()=>{if(!a.paused)return stop();
    if(!ctx)try{ctx=new(window.AudioContext||window.webkitAudioContext)();an=ctx.createAnalyser();an.fftSize=1024;dane=new Uint8Array(an.fftSize);ctx.createMediaElementSource(a).connect(an).connect(ctx.destination)}catch{an=null}
    try{if(ctx)await ctx.resume();await a.play();graj.textContent='Zatrzymaj';gra(x);petla()}catch{st.textContent='Ta przeglądarka nie odtworzyła nagrania.'}})});
+}
+
+/* preferencje czytania: ponowne kliknięcie odznacza; przy samym montażu nie mają zastosowania */
+const pf=$('#pref');
+if(pf){
+ const co=$('#l-co'),gr=$$('.pref',pf),montaz=()=>co.value.startsWith('montaż');
+ gr.forEach(p=>{const b=$$('button',p);b.forEach(x=>x.addEventListener('click',()=>{const w=x.getAttribute('aria-pressed')!=='true';if(!('kilka' in p.dataset))wcisk(b,null);x.setAttribute('aria-pressed',w)}))});
+ co.addEventListener('change',()=>{const g=$('#l-glos'),nd=g.options.length-1;pf.hidden=montaz();if(montaz())g.selectedIndex=nd;else if(g.selectedIndex===nd)g.selectedIndex=0});pf.hidden=montaz();
+ window.KMD.DOPISKI.push(f=>f.dataset.temat!=='Lektor lub podcast'||montaz()?'':gr.map(p=>[p.dataset.nazwa,$$('[aria-pressed=true]',p).map(x=>x.textContent).join(', ')]).filter(x=>x[1]).map(x=>x.join(': ')).join('\n'));
 }
 
 /* sesja: 80 zł za godzinę, bloki w jednym dniu z rabatem */

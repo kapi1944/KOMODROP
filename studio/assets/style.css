@@ -152,6 +152,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 .glos+.glos{margin-top:28px}.portret{width:100%;border-radius:22px;display:block}
 .glos h3{font-size:clamp(28px,3.4vw,44px);margin:0 0 6px}.glos blockquote{margin:18px 0;font-size:clamp(19px,1.9vw,24px);line-height:1.4;max-width:34ch}
 .glos .ster{margin-top:18px}.glos button:disabled{opacity:1;border-style:dashed;color:var(--sec);cursor:default}
+.pref{margin-top:18px}.pref .et{margin:0 0 8px;font-weight:700}.pref small{font-weight:400;font-size:15px}#pref h3{font-size:24px;margin:32px 0 6px}#pref>p{margin:0}
 .usta{transform-box:fill-box;transform-origin:50% 30%}
 @media(max-width:900px){.gr{grid-template-columns:repeat(2,minmax(0,1fr))}.glos{grid-template-columns:minmax(0,1fr)}.portret{max-width:300px;margin:auto}}
 @media(max-width:560px){.gr{gap:8px}.obsada button{grid-template-columns:52px minmax(0,1fr);font-size:14px}.obsada span{padding:4px 2px 4px 8px}}
