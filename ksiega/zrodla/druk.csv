@@ -6,26 +6,26 @@ Komodrop;Porost;Drugi akcent;#A9C47F;169;196;127;38;9;67;0;367 PC;7,7;do weryfik
 Komodrop;Kość;Tekst;#F2EFE4;242;239;228;4;4;10;0;7527 PC;2,4;do weryfikacji na wydruku próbnym;bliski
 Komodrop;Złoto znaku;Akcent;#E8B84A;232;184;74;9;29;89;0;7407 PC;1,5;do weryfikacji na wydruku próbnym;bliski
 Komodrop;Złoto faktury;Mikrowzór;#C4922C;196;146;44;;;;;;;"w druku realizuj lakierem UV, tłoczeniem lub grawerem; drugą farbę dobierz po próbie";tylko ekran
-Studio;Las nocą;Tło;#090E01;9;14;1;73;65;70;87;419 PC;16,4;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Komodrop Noc, Store Igliwie";słaby, dobierz z wzornika
-Studio;Ciemna zieleń;Powierzchnia;#263612;38;54;18;72;56;83;73;5743 PC;11,8;do weryfikacji na wydruku próbnym;słaby, dobierz z wzornika
-Studio;Stonowana zieleń;Linia;#536A36;83;106;54;70;40;100;30;5753 PC;4,3;do weryfikacji na wydruku próbnym;bliski
-Studio;Jasna zieleń;Drugi akcent;#859C60;133;156;96;53;25;81;5;5767 PC;8,1;do weryfikacji na wydruku próbnym;przybliżony
-Studio;Blada zieleń;Tekst;#E9F0D7;233;240;215;8;2;19;0;5807 PC;3,5;do weryfikacji na wydruku próbnym;bliski
+Studio;Szałwia;Tło;#B7CB92;183;203;146;31;9;55;0;577 PC;2,3;do weryfikacji na wydruku próbnym;bliski
+Studio;Blada zieleń;Powierzchnia;#E9F0D7;233;240;215;8;2;19;0;5807 PC;3,5;do weryfikacji na wydruku próbnym;bliski
+Studio;Jasna zieleń;Linia;#859C60;133;156;96;53;25;81;5;5767 PC;8,1;do weryfikacji na wydruku próbnym;przybliżony
+Studio;Ciemna szałwia;Drugi akcent;#3F5424;63;84;36;72;47;100;47;5747 PC;3,2;do weryfikacji na wydruku próbnym;bliski
+Studio;Ciemna zieleń;Tekst i znak;#263612;38;54;18;72;56;83;73;5743 PC;11,8;do weryfikacji na wydruku próbnym;słaby, dobierz z wzornika
 Studio;Jasne złoto;Akcent;#E0C16C;224;193;108;13;22;73;0;135 PC;8,7;do weryfikacji na wydruku próbnym;przybliżony
+Studio;Las nocą;Tło wzoru;#090E01;9;14;1;73;65;70;87;419 PC;16,4;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Komodrop Noc, Store Igliwie";słaby, dobierz z wzornika
+Studio;Stonowana zieleń;Wzór;#536A36;83;106;54;70;40;100;30;5753 PC;4,3;do weryfikacji na wydruku próbnym;bliski
 Studio;Jasny brąz;Detal;#916425;145;100;37;35;60;100;24;464 PC;5,3;do weryfikacji na wydruku próbnym;przybliżony
 Studio;Ciemny brąz;Podłoże;#4D2A0E;77;42;14;52;71;83;73;4625 PC;8,0;do weryfikacji na wydruku próbnym;przybliżony
 Studio;Ciemne złoto;Detal;#C89116;200;145;22;22;44;100;3;1245 PC;6,7;do weryfikacji na wydruku próbnym;przybliżony
 Studio;Złoto oka;Oko znaku;#E8B84A;232;184;74;9;29;89;0;7407 PC;1,5;do weryfikacji na wydruku próbnym;bliski
-Studio;Szałwia;Tło jasne;#B7CB92;183;203;146;31;9;55;0;577 PC;2,3;do weryfikacji na wydruku próbnym;bliski
-Studio;Ciemna szałwia;Napis na szałwii;#3F5424;63;84;36;72;47;100;47;5747 PC;3,2;do weryfikacji na wydruku próbnym;bliski
-Store;Igliwie;Tło;#172318;23;35;24;75;60;73;84;419 PC;9,4;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Komodrop Noc, Studio Las nocą";przybliżony
-Store;Zieleń butelkowa;Powierzchnia;#2D412F;45;65;47;79;51;87;67;Black 3 PC;4,4;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Komodrop Mech";bliski
-Store;Szałwia;Linia;#566C52;86;108;82;68;41;77;28;5615 PC;7,8;do weryfikacji na wydruku próbnym;przybliżony
+Store;Ciemny brąz;Tło;#4D2A0E;77;42;14;52;71;83;73;4625 PC;8,0;do weryfikacji na wydruku próbnym;przybliżony
+Store;Igliwie;Powierzchnia i znak;#172318;23;35;24;75;60;73;84;419 PC;9,4;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Komodrop Noc, Studio Las nocą";przybliżony
+Store;Jasny brąz;Linia;#916425;145;100;37;35;60;100;24;464 PC;5,3;do weryfikacji na wydruku próbnym;przybliżony
 Store;Len;Drugi akcent;#9EB393;158;179;147;42;20;50;0;7494 PC;7,6;do weryfikacji na wydruku próbnym;przybliżony
 Store;Kość;Tekst;#F2EFE4;242;239;228;4;4;10;0;7527 PC;2,4;do weryfikacji na wydruku próbnym;bliski
 Store;Złoto;Akcent;#E8B84A;232;184;74;9;29;89;0;7407 PC;1,5;do weryfikacji na wydruku próbnym;bliski
-Store;Ciemny brąz;Podłoże;#4D2A0E;77;42;14;52;71;83;73;4625 PC;8,0;do weryfikacji na wydruku próbnym;przybliżony
-Store;Jasny brąz;Wzór na brązie;#916425;145;100;37;35;60;100;24;464 PC;5,3;do weryfikacji na wydruku próbnym;przybliżony
+Store;Zieleń butelkowa;Detal;#2D412F;45;65;47;79;51;87;67;Black 3 PC;4,4;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Komodrop Mech";bliski
+Store;Szałwia;Detal;#566C52;86;108;82;68;41;77;28;5615 PC;7,8;do weryfikacji na wydruku próbnym;przybliżony
 Academy;Granat;Tło;#071630;7;22;48;83;73;60;81;Black 6 PC;11,6;"do weryfikacji na wydruku próbnym; ten sam Pantone co: Code Grafit";słaby, dobierz z wzornika
 Academy;Atrament;Powierzchnia;#142D50;20;45;80;98;81;36;61;289 PC;7,2;do weryfikacji na wydruku próbnym;przybliżony
 Academy;Stal;Linia;#3B618A;59;97;138;90;67;25;8;534 PC;5,9;do weryfikacji na wydruku próbnym;przybliżony
