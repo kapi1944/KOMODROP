@@ -45,6 +45,14 @@ if(gz){
  DOPISKI.unshift(()=>`Sesja: ${godz(ile)}, ${cena(ile)} zł`+(RABAT[ile]?` po rabacie ${RABAT[ile]}%`:''));
 }
 
+/* pakiety miksu: przełącznik i przeniesienie wyboru do formularza */
+const pk=$('#pakiety');
+if(pk){
+ const gr=$('.zakl',pk),b=$$('button',gr),P=$$('.pakiet',pk),pokaz=i=>{wcisk(b,b[i]);P.forEach((x,j)=>x.hidden=j!==i)};
+ gr.hidden=false;b.forEach((x,i)=>x.addEventListener('click',()=>pokaz(i)));pokaz(0);
+ $$('[data-mat]',pk).forEach(a=>a.addEventListener('click',()=>{$('#m-mat').value=a.dataset.mat}));
+}
+
 /* bon podarunkowy */
 const bon=$('#bon');
 if(bon){
