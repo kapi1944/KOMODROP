@@ -88,13 +88,23 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 .zasady p{margin:0}
 .okruch{margin:0 0 20px;font-size:16px}
 .wynik{font:700 clamp(40px,5vw,64px)/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;margin:18px 0 8px}
-/* pory */
-.tydz{border-collapse:separate;border-spacing:5px;width:100%;table-layout:fixed}
-.tydz th{font-size:15px;text-align:left;font-weight:700}.tydz thead th{text-align:center}
-.tydz thead td{width:100px}
-.tydz button{width:100%;min-height:46px;border:2px solid var(--lin);border-radius:10px;background:transparent;padding:0}
-.tydz button::before{content:"+"}.tydz button[aria-pressed=true]::before{content:"✓"}
-.tydz button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+/* kalendarz */
+.kal{max-width:520px}
+.kal-g{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.kal-g b{font:700 22px/1.2 "Bricolage Grotesque",sans-serif}
+.kal-d,.kal-s{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}
+.kal-d{font-size:15px;font-weight:700;margin-bottom:6px}
+.kal-s button{min-height:46px;border:2px solid var(--lin);border-radius:10px;background:transparent;padding:0;font-weight:700}
+.kal button:disabled{border-color:transparent;opacity:.45;cursor:default;font-weight:400;text-decoration:line-through}
+.kal .kal-g button:disabled{text-decoration:none}
+.kal-s button:not(:disabled):hover{border-color:var(--ink)}
+.kal-s [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+/* wysyłka */
+.wiad input[type=email],.wiad input[type=file]{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:2px solid var(--lin);background:var(--pow);font-size:16px}
+.pow .wiad input[type=email],.pow .wiad input[type=file]{background:var(--bg)}
+.zgoda{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;font-weight:400;margin-bottom:18px}
+.zgoda input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--acc)}
+.pulapka{position:absolute;left:-9999px}
 /* uwagi */
 .os{position:relative;margin-top:12px}
 .os canvas{width:100%;height:150px;display:block}
@@ -117,6 +127,6 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 .bon .dol img{width:118px}
 @media(max-width:900px){.zasady{grid-template-columns:minmax(0,1fr)}
 .uslugi a{grid-template-columns:minmax(0,1fr)}.uslugi .kw{text-align:left}}
-@media(max-width:560px){.bon{aspect-ratio:auto}.tydz th{font-size:13px}.tydz{border-spacing:3px}.tydz thead td{width:84px}
+@media(max-width:560px){.bon{aspect-ratio:auto}
 .uwagi li{grid-template-columns:auto minmax(0,1fr)}.uwagi li .usun{grid-column:2;justify-self:start}
 .cennik .kw{font-size:19px;white-space:normal}}

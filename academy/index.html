@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Komodrop Academy · Uczysz się, poprawiając</title>
+<meta name="description" content="Academy jest w przygotowaniu. Pierwsze ćwiczenie możesz zrobić już teraz.">
+<meta name="theme-color" content="#071630">
+<link rel="canonical" href="https://academy.komodrop.pl/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pl_PL"><meta property="og:url" content="https://academy.komodrop.pl/">
+<meta property="og:title" content="Komodrop Academy · Uczysz się, poprawiając"><meta property="og:description" content="Academy jest w przygotowaniu. Pierwsze ćwiczenie możesz zrobić już teraz.">
+<meta property="og:image" content="https://academy.komodrop.pl/assets/og-ACA.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/znaki/ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header class="top"><div class="w">
+<a class="logo" href="index.html"><img src="assets/znaki/poziome.svg" alt="Komodrop Academy, strona główna" width="175" height="48"></a>
+<button id="menu" class="btn2 maly" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Menu"><a href="#kurs">Jak będą wyglądać kursy</a><a href="#znac">Daj znać</a></nav>
+</div></header>
+<main id="tresc">
+<section class="band"><div class="w hero cw"><div><p class="budowa">W przygotowaniu</p><h1>Popraw ten plakat.</h1><p class="lead">Ktoś mija go w pośpiechu, trzy metry dalej. Ma zauważyć co, kiedy i gdzie. Przesuwaj suwaki, aż spełnisz wszystkie warunki.</p>
+<div class="suwaki"><label for="s1">Wielkość tytułu</label><input type="range" id="s1" min="18" max="76" value="24"><label for="s2">Odstęp między grupami</label><input type="range" id="s2" min="2" max="56" value="6"><label for="s3">Margines</label><input type="range" id="s3" min="4" max="48" value="8"></div>
+<ul id="ocena" class="ocena" aria-live="polite"></ul><div class="cta"><button class="btn" id="przedpo" aria-pressed="false">Pokaż wersję początkową</button><button class="btn2" id="reset">Zacznij od nowa</button></div></div>
+<div class="sciana"><div class="plakat" id="plakat"><strong>Kiermasz roślin</strong><div class="gr"><b>sobota, 10:00–16:00</b><span>Rynek 4, wejście od podwórka</span></div><p>Przynieś szczepki na wymianę. Będą doniczki, ziemia i ktoś, kto powie, czemu monstera żółknie.</p></div></div></div></section>
+
+<section class="band pow" id="kurs"><div class="w dwa"><div><h2>Co znajdziesz w każdym kursie</h2><ul class="lista"><li><b>Darmowa minilekcja</b>Sprawdzasz sposób uczenia, zanim cokolwiek kupisz.</li><li><b>Surowe pliki do ćwiczeń</b>Pracujesz na przygotowanym materiale, a nie szukasz własnego.</li><li><b>Voucher po ukończeniu</b>Kto przejdzie cały kurs, dostaje voucher na zakup następnego.</li></ul></div>
+<div><h2>To nie dla Ciebie, jeśli…</h2><ul class="lista"><li><b>Chcesz tylko oglądać</b>Każda lekcja kończy się zadaniem. Bez niego zostanie w głowie niewiele.</li><li><b>Potrzebujesz efektu na jutro</b>Szybciej będzie zlecić pracę niż się jej uczyć.</li></ul></div></div></section>
+<section class="band" id="znac"><div class="w dwa"><div><h2>Czego chcesz się nauczyć?</h2><p>Dopiero wybieramy pierwszy temat. Napisz, co Ci nie wychodzi, a damy znać, kiedy powstanie kurs.</p></div>
+<form class="wiad" data-temat="Czekam na Academy" data-start="Cześć! Czekam na Komodrop Academy.">
+<div class="pole"><label for="a-co">Temat</label><input id="a-co" type="text" data-et="Temat"></div><div class="pole"><label for="a-gdzie">W którym miejscu przestaje się udawać?</label><textarea id="a-gdzie" rows="3" data-et="Trudność"></textarea></div>
+<div class="cta" style="margin-top:0"><button class="btn">Otwórz w poczcie</button><button class="btn2 kopiuj" type="button">Kopiuj wiadomość</button></div>
+<p class="stan" role="status"></p></form></div></section>
+</main>
+<footer><div class="w"><p>Komodrop Studio · Trzebiatów</p><p><a href="mailto:kontakt@komodrop.pl">kontakt@komodrop.pl</a></p><p><a href="https://komodrop.pl">Grupa Komodrop</a></p></div></footer>
+<script src="assets/projekt.js"></script>
+<script src="assets/academy.js"></script>
+</body>
+</html>

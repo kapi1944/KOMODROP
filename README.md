@@ -6,7 +6,15 @@ Wydanie 2027.4. Strona jest statyczna i publikowana przez GitHub Pages.
 
 ## Strony projektów
 
-- `studio/` – strona Komodrop Studio, docelowo studio.komodrop.pl
-- `store/` – strona Komodrop Store, docelowo store.komodrop.pl
+| Katalog | Strona | Stan |
+| --- | --- | --- |
+| `studio/` | Komodrop Studio | cennik, kalendarz, formularz z plikami |
+| `store/` | Komodrop Store | darmowe tapety z licencją |
+| `webs/` | Komodrop Webs | przykłady, suwak przed i po, cennik, raty z wykupem |
+| `films/` | Komodrop Films | montaż z nagrań klienta |
+| `academy/` | Komodrop Academy | w przygotowaniu |
+| `code/` | Komodrop Code | w przygotowaniu |
 
-Każdy katalog zawiera wszystkie swoje zasoby, więc można go wgrać w całości do katalogu subdomeny. Strony niczego nie wysyłają na serwer: wiadomości otwierają się w poczcie, a tapety i licencje powstają w przeglądarce.
+Każdy katalog zawiera wszystkie swoje zasoby, więc można go wgrać w całości do katalogu subdomeny. Bez PHP wszystkie formularze otwierają pocztę z gotową treścią.
+
+Formularz i kalendarz Studio potrzebują PHP 8.0 lub nowszego i uzupełnionego na hostingu pliku `studio/ustawienia.php`. Nie dodawaj uzupełnionej wersji do repozytorium. Zgłoszenia trafiają do `studio/dane/`, którego zawartość jest ignorowana przez git.
