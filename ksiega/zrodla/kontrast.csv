@@ -9,10 +9,10 @@
 #090E01;#859C60;wzór;6,44;3;spełnia
 #090E01;#E9F0D7;pole, tekst, wzór, znak;16,66;4,5;spełnia
 #090E01;#E0C16C;napis, pole, tekst, wzór, znak;11,18;4,5;spełnia
-#263612;#E0C16C;wzór;7,42;3;spełnia
+#263612;#E0C16C;pole, napis;7,42;4,5;spełnia
 #536A36;#E9F0D7;wzór;5,14;3;spełnia
 #172318;#F2EFE4;pole, tekst, wzór, znak;14,14;4,5;spełnia
-#172318;#E8B84A;napis, pole, tekst, wzór, znak;8,83;4,5;spełnia
+#172318;#E8B84A;oko i uchwyt znaku, pole, napis;8,83;3;spełnia
 #172318;#9EB393;wzór;7,23;3;spełnia
 #2D412F;#E8B84A;wzór;5,97;3;spełnia
 #566C52;#F2EFE4;wzór;4,98;3;spełnia
@@ -39,8 +39,8 @@
 #6A040F;#E88A86;wzór;5,14;3;spełnia
 #1C0405;#9A0D1B;znak (ozdobny);2,29;3;poniżej progu, tylko ozdobnie
 #400404;#9A0D1B;wzór (ozdobny);1,98;3;poniżej progu, tylko ozdobnie
-#263612;#B7CB92;znak na szałwii;7,39;3;spełnia
-#3F5424;#B7CB92;napis na szałwii;4,78;4,5;spełnia
+#263612;#B7CB92;tekst, znak na szałwii;7,39;4,5;spełnia
+#3F5424;#B7CB92;drugi akcent, napis na szałwii;4,78;4,5;spełnia
 #4D2A0E;#916425;wzór;2,45;3;poniżej progu, tylko ozdobnie
 #4D2A0E;#E8B84A;pole, wzór;6,89;3;spełnia
 #090E01;#E8B84A;oko znaku;10,59;3;spełnia
@@ -48,3 +48,10 @@
 #1C0405;#E8B84A;oko znaku;10,65;3;spełnia
 #202327;#E8B84A;oko znaku;8,55;3;spełnia
 #291D41;#E8B84A;oko znaku;8,46;3;spełnia
+#859C60;#B7CB92;linia (ozdobna);1,73;3;poniżej progu, tylko ozdobnie
+#263612;#E9F0D7;tekst, pole, napis;11,06;4,5;spełnia
+#263612;#E8B84A;oko znaku;7,03;3;spełnia
+#E8B84A;#B7CB92;oko znaku na tle;1,05;3;poniżej progu, tylko ozdobnie
+#4D2A0E;#F2EFE4;tekst, znak;11,04;4,5;spełnia
+#4D2A0E;#9EB393;drugi akcent, ikona, obrys;5,64;4,5;spełnia
+#172318;#4D2A0E;znak na brązie (ozdobny);1,28;3;poniżej progu, tylko ozdobnie
