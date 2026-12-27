@@ -11,7 +11,7 @@ const DOPISKI=[],SESJA={ile:1};let serwer=null;
 $$('form.wiad').forEach(f=>{
  const tresc=()=>{
   const l=[f.dataset.start||'Cześć!',''];
-  DOPISKI.forEach(d=>{const t=d();if(t)l.push(t)});
+  DOPISKI.forEach(d=>{const t=d(f);if(t)l.push(t)});
   $$('[data-et]',f).forEach(p=>{const v=p.value.trim();if(v)l.push(`${p.dataset.et}: ${v}`)});
   return l.join('\n');
  };
