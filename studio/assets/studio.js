@@ -36,6 +36,24 @@ if(g){
  poz.addEventListener('input',()=>{A.currentTime=B.currentTime=poz.value/1000*(B.duration||0);czas.textContent=fmt(B.currentTime)});ustaw();
 }
 
+/* głosy postaci: wybór z obsady, odsłuch i usta poruszające się w rytm nagrania */
+const gl=$('#glosy');
+if(gl){
+ const ob=$('.obsada',gl),b=$$('button',ob),G=$$('.glos',gl),spokoj=matchMedia('(prefers-reduced-motion:reduce)').matches,stopy=[];
+ const pokaz=i=>{wcisk(b,b[i]);G.forEach((x,j)=>x.hidden=j!==i)};
+ ob.hidden=false;b.forEach((x,i)=>x.addEventListener('click',()=>{stopy.forEach(f=>f());pokaz(i)}));pokaz(0);
+ $$('[data-wybor]',gl).forEach(a=>a.addEventListener('click',()=>{const n=a.dataset.wybor;$('#l-glos').value=n;$('#l-co').value=/^(narrator|głos reklamowy)$/.test(n)?'nagranie lektorskie':'dubbing lub głos postaci'}));
+ G.filter(x=>x.dataset.src).forEach(x=>{
+  const a=new Audio(x.dataset.src),graj=$('.graj',x),poz=$('[type=range]',x),czas=$('.czas',x),st=$('.stan',x),u=$('.usta',x);let ctx,an,dane,raf;a.preload='metadata';
+  const post=()=>{poz.value=a.currentTime/(a.duration||1)*1000;czas.textContent=fmt(a.currentTime)};
+  const petla=()=>{if(an&&!spokoj){an.getByteTimeDomainData(dane);let m=0;for(const v of dane)m=Math.max(m,Math.abs(v-128));u.style.transform=`scaleY(${(.35+Math.min(1,m/70)*1.05).toFixed(2)})`}post();raf=requestAnimationFrame(petla)};
+  const stop=()=>{a.pause();cancelAnimationFrame(raf);graj.textContent='Odtwórz';u.style.transform=''};stopy.push(stop);ustap(x,stop);
+  a.addEventListener('ended',()=>{a.currentTime=0;stop();post()});poz.addEventListener('input',()=>{a.currentTime=poz.value/1000*(a.duration||0);post()});
+  graj.addEventListener('click',async()=>{if(!a.paused)return stop();
+   if(!ctx)try{ctx=new(window.AudioContext||window.webkitAudioContext)();an=ctx.createAnalyser();an.fftSize=1024;dane=new Uint8Array(an.fftSize);ctx.createMediaElementSource(a).connect(an).connect(ctx.destination)}catch{an=null}
+   try{if(ctx)await ctx.resume();await a.play();graj.textContent='Zatrzymaj';gra(x);petla()}catch{st.textContent='Ta przeglądarka nie odtworzyła nagrania.'}})});
+}
+
 /* sesja: 80 zł za godzinę, bloki w jednym dniu z rabatem */
 const STAWKA=80,RABAT={3:10,4:10,5:15,6:15},cena=n=>Math.round(n*STAWKA*(100-(RABAT[n]||0))/100),{DOPISKI,ustawIle}=window.KMD;
 const gz=$('#godziny');
