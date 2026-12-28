@@ -2,6 +2,13 @@
 
 ## Wydanie 2027.7 · 27 grudnia 2026
 
+**Obrazki podglądu linku z hasłami projektów (decyzja właściciela, 28 grudnia)**
+- Obrazek projektu pokazuje opis oferty, poziomą kreskę w kolorze wyróżnienia i hasło statyczne. Teksty są w tresci.json (galezie → podglad): „*słowo*” ma kolor projektu, „_słowo_” złoto oka #E8B84A. W adresie kolor wyróżnienia ma tylko nazwa przed pierwszą kropką.
+- Studio ma na obrazku ciemną zieleń #263612 zamiast szałwii.
+- Hasło statyczne Studia: „Niech Twój dźwięk nabierze nowego wymiaru.”, Academy: „Naucz się tworzyć. Krok po kroku.” W animacji Academy dalej są: nagrywać, miksować, aranżować.
+- Films: pierwsze zmieniające się słowo hasła („Chwila”) jest w złocie oka, drugie („Film”) zostaje w czerwieni #D3202F.
+- Nowe opisy ofert projektów (tresci.json → galezie → zakres) i te same teksty w sekcji „Jedna grupa, sześć projektów” na stronie głównej.
+
 **Katalog wzorów: opisy w kolorach projektów (decyzja właściciela, 28 grudnia)**
 - Pole z opisem pod wzorem i okno powiększenia mają kolory palety swojego projektu: Komodrop #24361A, Studio #B7CB92, Store #4D2A0E, Academy #142D50, Films #6A040F, Code #35393F, Webs #3F2B61. Przełącznik kolorów strony ich nie zmienia.
 

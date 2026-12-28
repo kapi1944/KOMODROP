@@ -141,17 +141,32 @@ def kopie():
 
 
 # ───────── 3. obrazki podglądu linku (układ i kolory zatwierdzone 21–25.12.2026) ─────────
+ZLOTO = '#E8B84A'
+
+
 def og_html(b, tok, tresci):
     k = tok['marki'][b]['kolory']
     adres = 'komodrop.pl' if b == 'KMD' else f'{KATALOGI[b]}.komodrop.pl'
-    haslo = tresci['marka']['haslo'] if b == 'KMD' else tresci['galezie'][b]['zakres']
-    haslo = re.sub(r'(?<=\s)([aiouwzAIOUWZ])\s', r'\1&nbsp;', html.escape(haslo))
-    rozmiar = 56
+    twarde = lambda t: re.sub(r'(?<=[\s|])([aiouwzAIOUWZ])\s', r'\1&nbsp;', html.escape(t)).replace('|', '<br>')
+    podglad = tresci['galezie'][b].get('podglad')
+    haslo = twarde(podglad['haslo'] if podglad else tresci['marka']['haslo'])
     if b == 'KMD':   # pytanie i odpowiedź w osobnych wierszach, „oko” w złocie oka warana
-        rozmiar = 52
         haslo = haslo.replace('? ', '?<br>', 1).replace('oko', f'<span style="color:{k["akcent"]}">oko</span>')
+        haslo = f'<div style="font:700 52px/1.05 B;letter-spacing:-.01em">{haslo}</div>'
     kafel = k[{'STU': 'tlo', 'FIL': 'tlo', 'STO': 'akcent', 'ACA': 'akcent'}.get(b, 'powierzchnia')]
     kreska = k[{'STU': 'tekst', 'FIL': 'drugiAkcent'}.get(b, 'akcent')]
+    znak_poziomy, akcent = f'{b}-L-poziome-podstawowy', kreska
+    if podglad:   # opis, kreska i hasło; *słowo* w kolorze projektu, _słowo_ w złocie oka; „|” = nowy wiersz
+        akcent = kreska = {'STU': ZLOTO, 'FIL': '#D3202F'}.get(b, k['akcent'])
+        for znacznik, kolor in (('*', akcent), ('_', ZLOTO)):
+            z = re.escape(znacznik)
+            haslo = re.sub(f'{z}(.+?){z}', rf'<span style="color:{kolor}">\1</span>', haslo)
+        haslo = f'''<div><div style="font:700 37px/1.18 I">{twarde(podglad['opis'])}</div><div style="height:3px;border-radius:2px;margin:16px 0 14px;background:{akcent}"></div><div style="font:700 {podglad['rozmiar']}px/1.08 B;letter-spacing:-.015em;white-space:nowrap">{haslo}</div></div>'''
+        nazwa_projektu, reszta = adres.split('.', 1)
+        adres = f'<span><span style="color:{akcent}">{nazwa_projektu}</span>.{reszta}</span>'
+    if b == 'STU':   # ciemna zieleń z palety Studia zamiast szałwii
+        k = {**k, 'tlo': '#263612', 'tekst': '#E9F0D7'}
+        znak_poziomy = 'STU-L-poziome-ciemne-tlo'
     margines = {'ACA': 12, 'STU': 20}.get(b, 44)
     # kafel Store i Academy ma jaśniejszy kolor projektu, więc leży na nim znak w wersji na to tło
     wersja = 'jasniejsze-tlo' if b in ('STO', 'ACA') else 'podstawowy'
@@ -174,9 +189,9 @@ body{{width:1200px;height:630px;overflow:hidden;background:{k['tlo']};color:{k['
 <div style="position:absolute;left:0;top:0;width:560px;height:630px;background:url({wzor}) {polozenie}"></div>
 <div style="position:absolute;left:100px;top:135px;width:360px;height:360px;border-radius:54px;background:{kafel};padding:{margines}px">{sygnet}</div>
 <div style="position:absolute;left:615px;top:62px;width:545px;height:506px;display:flex;flex-direction:column;justify-content:space-between">
-<div style="width:470px">{plik_znaku(f'{b}-L-poziome-podstawowy').read_text('utf-8')}</div>
-<div style="font:700 {rozmiar}px/1.05 B;letter-spacing:-.01em">{haslo}</div>
-<div style="display:flex;align-items:center;gap:16px;font:400 32px/1 M;letter-spacing:.01em"><span style="width:34px;height:5px;border-radius:3px;background:{kreska}"></span>{adres}</div></div></body></html>'''
+<div style="width:470px">{plik_znaku(znak_poziomy).read_text('utf-8')}</div>
+{haslo}
+<div style="display:flex;align-items:center;gap:16px;font:400 {35 if podglad else 32}px/1 M;letter-spacing:{'0' if podglad else '.01em'}"><span style="width:34px;height:5px;border-radius:3px;background:{kreska}"></span>{adres}</div></div></body></html>'''
 
 
 def rysuj(strona, cel):
