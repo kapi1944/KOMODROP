@@ -65,7 +65,7 @@
     $$('[data-f]').forEach(function(b){b.addEventListener('click',function(){F=b.dataset.f;$$('[data-f]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});apply()})});
     $$('[data-v]').forEach(function(b){b.addEventListener('click',function(){V=b.dataset.v;$$('[data-v]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});apply()})});
     var dlg=$('#dlg');
-    $$('[data-open]',cat).forEach(function(b){b.addEventListener('click',function(){var c=b.dataset.open,d=D[c];
+    $$('[data-open]',cat).forEach(function(b){b.addEventListener('click',function(){var c=b.dataset.open,d=D[c];dlg.setAttribute('data-marka',c.slice(0,3));
       var p=$('#dlg-p');p.style.backgroundImage=bg(c,V);p.style.backgroundSize=d.px+'px '+d.px+'px';p.setAttribute('role','img');p.setAttribute('aria-label','Wzór '+d.n+' w rozmiarze 1:1 ekranowym');
       $('#dlg-c').textContent=c+' · wariant '+V+' · strona katalogu '+d.s;$('#dlg-t').textContent=d.n;$('#dlg-m').textContent=d.m;
       var t=$('#dlg-s');t.textContent='';[['Bok kafelka',d.mm+' mm · '+d.px+' px'],['Na stronie WWW',d.w],['Produkt 1',d.p[0]],['Produkt 2',d.p[1]]].forEach(function(r){var tr=document.createElement('tr'),th=document.createElement('th'),td=document.createElement('td');th.scope='row';th.textContent=r[0];td.textContent=r[1];tr.appendChild(th);tr.appendChild(td);t.appendChild(tr)});
