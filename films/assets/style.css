@@ -111,6 +111,7 @@ main .ster{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24
 .wers{display:block}
 .slowo{display:inline-grid;position:relative;overflow-x:visible;overflow-y:clip;white-space:nowrap;color:#D3202F;padding-bottom:.08em;margin-bottom:-.08em}
 .slowo>span{grid-area:1/1;top:0;left:0}
+.slowo.zloto{color:#E8B84A}
 @media(max-width:900px){.haslo{font-size:clamp(29px,9.3vw,60px)}}
 @media(max-width:780px){.lam{display:block}}
 
