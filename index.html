@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Komodrop · Wsłuchani w Twój głos</title>
+<title>Komodrop · Masz pomysł? My mamy do tego oko</title>
 <meta name="claude:search" content="Strona główna grupy Komodrop: jednostronicowa prezentacja grupy i jej sześciu projektów (Studio, Store, Academy, Films, Code, Webs). Ciemne, pełnoekranowe pasy w kolorach każdego projektu, znaki z okiem warana i wzory w tle, przewijana jak onepage.">
 <meta name="description" content="Grupa Komodrop z Trzebiatowa: nagrania i miks, montaż filmów, strony internetowe, autorskie produkty, kursy produkcji muzycznej i automatyzacja.">
 <meta name="theme-color" content="#0B1208">
@@ -11,9 +11,9 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:url" content="https://komodrop.pl/">
-<meta property="og:title" content="Komodrop · Wsłuchani w Twój głos">
+<meta property="og:title" content="Komodrop · Masz pomysł? My mamy do tego oko">
 <meta property="og:description" content="Grupa Komodrop z Trzebiatowa: nagrania i miks, montaż filmów, strony internetowe, autorskie produkty, kursy produkcji muzycznej i automatyzacja.">
-<meta property="og:image" content="https://komodrop.pl/assets/og/og-KMD.png?v=017d07b9">
+<meta property="og:image" content="https://komodrop.pl/assets/og/og-KMD.png?v=fb60ae52">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -37,6 +37,13 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 body{margin:0;background:#0B1208;color:#F2EFE4;font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0 0 .5em}
 h1{font-size:clamp(40px,6.4vw,76px);letter-spacing:-.02em}
+/* hasła z przewijanym słowem (assets/slowa.js): w hero 2 wiersze, w sekcji projektów 2 */
+.haslo{line-height:1.12}.hero .haslo{font-size:clamp(20px,3.3vw,44px)}.naglowek .haslo{font-size:clamp(20px,3.5vw,46px)}
+.wers{display:block}
+.rolka{display:inline-grid;position:relative;overflow-x:visible;overflow-y:clip;white-space:nowrap;padding-bottom:.08em;margin-bottom:-.08em}
+.rolka>span{grid-area:1/1;top:0;left:0}
+.k-STU{color:#B7CB92}.k-STO{color:#916425}.k-ACA{color:#9ED4FF}.k-FIL{color:#D3202F}.k-COD{color:#FF8A28}.k-WEB{color:#C4A1FF}.oko-z{color:#E8B84A;font-weight:inherit}
+@media(max-width:860px){.hero .haslo{font-size:clamp(17px,6.3vw,54px)}}@media(max-width:700px){.naglowek .haslo{font-size:clamp(22px,7vw,46px)}}
 h2{font-size:clamp(30px,3.8vw,48px);letter-spacing:-.01em}
 h3{font-size:22px}
 p{margin:0 0 1em;max-width:62ch}
@@ -120,7 +127,7 @@ img{max-width:100%}
 @media(max-width:640px){.nazwa{grid-template-columns:1fr}}
 
 /* rodzina */
-.rodzina{background:var(--pow)}
+.rodzina{background:var(--pow)}.rodzina .k-FIL{color:#F04A50}.naglowek .haslo{margin:14px 0 0}
 .naglowek{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end}
 .drzewo{width:100%;height:auto;margin:32px 0 24px}
 .drzewo .lin{fill:none;stroke:var(--dru);stroke-width:2;stroke-dasharray:7 7;opacity:.7}
@@ -210,7 +217,7 @@ img{max-width:100%}
 <div class="wrap hero-in">
 <div class="hero-txt">
 <p class="lbl">Grupa Komodrop · Trzebiatów</p>
-<h1 id="h-hero">Wsłuchani w&nbsp;Twój głos.</h1>
+<h1 id="h-hero" class="haslo" aria-label="Masz pomysł na film? My mamy do tego oko."><span class="wers">Masz pomysł na <span class="rolka" data-slowa="piosenkę:STU,stronę:WEB,aplikację:COD,bit:ACA,styl:STO,podcast:STU,teledysk:FIL"><span class="k-FIL">film</span></span>?</span> <span class="wers">My mamy do tego <b class="oko-z">oko</b>.</span></h1>
 <p class="lead">Nagrywamy i&nbsp;miksujemy muzykę, montujemy filmy i&nbsp;tworzymy strony internetowe.</p>
 <p>Przygotowujemy też sklep z&nbsp;autorskimi produktami, kursy produkcji muzycznej i&nbsp;narzędzia do automatyzacji.</p>
 <div class="cta"><a class="btn" href="#g-STU">Poznaj Studio</a><a class="btn2" href="#projekty">Zobacz projekty</a></div>
@@ -254,7 +261,7 @@ img{max-width:100%}
 <p class="obietnica">Wspólnie wybierzemy, co zachować w&nbsp;Twoim wykonaniu. Każdą zmianę usłyszysz podczas odsłuchu.</p>
 </div></section><section id="projekty" class="m-KMD band rodzina" data-sekcja="KMD" aria-labelledby="h-rodzina">
 <div class="wrap">
-<div class="naglowek"><h2 id="h-rodzina">Jedna grupa, sześć projektów</h2><p>Każdy projekt zajmuje się inną dziedziną i&nbsp;nosi nazwę „Komodrop” z&nbsp;dopiskiem. Znak projektu to oko warana w&nbsp;ramie, która mówi, czym się zajmuje.</p></div>
+<div class="naglowek"><div><p class="lbl">Jedna grupa, sześć projektów</p><h2 id="h-rodzina" class="haslo" aria-label="Twój pomysł zasługuje na film."><span class="wers">Twój pomysł</span> <span class="wers">zasługuje na <span class="rolka" data-slowa="piosenkę:STU,stronę:WEB,aplikację:COD,podcast:STU,teledysk:FIL,własny bit:ACA"><span class="k-FIL">film</span></span>.</span></h2></div><p>Każdy projekt zajmuje się inną dziedziną i&nbsp;nosi nazwę „Komodrop” z&nbsp;dopiskiem. Znak projektu to oko warana w&nbsp;ramie, która mówi, czym się zajmuje.</p></div>
 <svg class="drzewo" viewBox="-230 0 1460 520" role="img" aria-label="Grupa Komodrop w środku, sześć projektów połączonych liniami">
 <g class="lin"><path d="M410 260 C300 260 300 90 190 90"/><path d="M410 260 C300 260 300 260 190 260"/><path d="M410 260 C300 260 300 430 190 430"/><path d="M590 260 C700 260 700 90 810 90"/><path d="M590 260 C700 260 700 260 810 260"/><path d="M590 260 C700 260 700 430 810 430"/><circle cx="500" cy="260" r="118"/></g>
 <svg data-znak="KMD-L-sygnet-podstawowy" x="410" y="170" width="180" height="180" viewBox="0 0 100 100"><circle cx="50" cy="50" r="30.0" fill="#E8B84A"/><g transform="rotate(-30.0 50 50)"><path d="M50 27.0C52.610 35.550 64.500 39.825 64.500 55.5A14.5 14.5 0 1 1 35.500 55.5C35.500 39.825 47.390 35.550 50 27.0Z" fill="#0B1208"/></g><circle cx="56.5" cy="50.5" r="4.7" fill="#F2EFE4"/><path d="M14.991 63.439A37.5 37.5 0 0 1 14.991 36.561" fill="none" stroke="#E8B84A" stroke-width="5.8" stroke-linecap="round"/><path d="M83.413 32.975A37.5 37.5 0 0 1 83.413 67.025" fill="none" stroke="#E8B84A" stroke-width="5.8" stroke-linecap="round"/><path d="M17.946 84.374A47.0 47.0 0 0 1 17.946 15.626" fill="none" stroke="#E8B84A" stroke-width="5.8" stroke-linecap="round"/><path d="M82.054 15.626A47.0 47.0 0 0 1 82.054 84.374" fill="none" stroke="#E8B84A" stroke-width="5.8" stroke-linecap="round"/></svg>
@@ -413,5 +420,6 @@ function post(){const h=document.documentElement,max=h.scrollHeight-innerHeight;
 addEventListener('scroll',post,{passive:true});post();
 }</script>
 <script src="assets/oko.js"></script>
+<script src="assets/slowa.js"></script>
 </body>
 </html>

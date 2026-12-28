@@ -159,6 +159,16 @@ footer .w{display:flex;flex-wrap:wrap;gap:6px 32px}footer p{margin:0}footer p:fi
 @media(max-width:560px){.gr{gap:8px}.obsada button{grid-template-columns:52px minmax(0,1fr);font-size:14px}.obsada span{padding:4px 2px 4px 8px}}
 @media(max-width:380px){.obsada button{grid-template-columns:42px minmax(0,1fr);font-size:13px}.obsada span{padding-left:6px}}
 
+/* hero na kolorze Las nocą */
+.t-mrok .hero .ciemny{background:#263612;--bg:#263612;--pow:#090E01;--lin:#859C60}
+/* hasło z przewijanym słowem (assets/slowa.js): 2 wiersze, na telefonie najwyżej 3 */
+.haslo{font-size:clamp(19px,3.3vw,46px);line-height:1.12}
+.wers{display:block}
+.slowo{display:inline-grid;position:relative;overflow-x:visible;overflow-y:clip;white-space:nowrap;color:#E8B84A;padding-bottom:.08em;margin-bottom:-.08em}
+.slowo>span{grid-area:1/1;top:0;left:0}
+@media(max-width:900px){.haslo{font-size:clamp(25px,8vw,46px)}}
+@media(max-width:780px){.lam{display:block}}
+
 /* tła sekcji */
 .band[class*=" t-"]{background:var(--bg);color:var(--ink)}
 .band.t-szalwia{--bg:#B7CB92;--pow:#E9F0D7;--lin:#859C60;--sec:#3F5424;--ink:#263612;--acc:#263612;--bp:#263612;--bn:#E9F0D7;color-scheme:light}

@@ -102,3 +102,11 @@ main .ster{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24
 .wynik span{display:block;margin-top:14px;font-size:19px}
 
 @media(max-width:900px){.narz{grid-template-columns:minmax(0,1fr)}.opcje{grid-template-columns:1fr 1fr;align-self:auto}.narz textarea,#wyj{min-height:0}}
+
+/* hasło z przewijanym słowem (assets/slowa.js): 2 wiersze */
+.haslo{font-size:clamp(19px,3.75vw,53px);line-height:1.12}
+.wers{display:block}
+.slowo{display:inline-grid;position:relative;overflow-x:visible;overflow-y:clip;white-space:nowrap;color:var(--acc);padding-bottom:.08em;margin-bottom:-.08em}
+.slowo>span{grid-area:1/1;top:0;left:0}
+@media(max-width:900px){.haslo{font-size:clamp(20px,7.2vw,53px)}}
+@media(max-width:780px){.lam{display:block}}

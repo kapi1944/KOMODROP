@@ -2,6 +2,12 @@
 
 ## Wydanie 2027.7 · 27 grudnia 2026
 
+**Hero Studia na kolorze Las nocą i hasła projektów (decyzja właściciela, 28 grudnia)**
+- Pierwszy ekran Studia, na stronie i w makiecie w rozdziale 09, ma tło #090E01, tekst #E9F0D7, akcent i główny przycisk #E0C16C. W makiecie leży na nim znak w wersji ciemne-tlo. Tłem marki Studio pozostaje szałwia.
+- Hasła z przewijanym słowem (tresci.json → galezie → haslo i hasloSlowa): Studio „Niech Twój wokal nabierze nowego wymiaru.”, Webs „Twoja firma zasługuje na dobrą stronę.”, Academy „Twój pierwszy utwór. Krok po kroku.”, Code „Masz ważniejsze zajęcia niż przepisywanie.”, Store „Zaprojektowane tak, że aż chce się mieć.”, Films „Chwila minie. Film zostanie.” (zmieniają się oba słowa naraz)
+- Zmienia się tylko kolor czcionki słowa, bez tła: w Studiu złoto oka #E8B84A, w Films rozjaśniona krew #D3202F (akcent #9A0D1B ma na tle Films tylko 2,29 : 1), w pozostałych projektach akcent marki. Hasło zajmuje 2 wiersze, na telefonie najwyżej 3. W druku i przy ograniczonym ruchu zostaje pierwsze słowo z listy. Dotychczasowy nagłówek opisowy stoi nad hasłem.
+- Nowe hasło grupy zamiast „Wsłuchani w Twój głos.”: „Masz pomysł na film? My mamy do tego oko.” (hero strony głównej), „Pomysł na film? Mamy do tego oko.” (okładka księgi), „Twój pomysł zasługuje na film.” (sekcja projektów). Wersja bez ruchu, do druku i podglądu linku: „Masz pomysł? My mamy do tego oko.” Słowo ma kolor swojego projektu, a „oko” złoto #E8B84A, także w wersji bez ruchu. Mikrodruk w motywach wzorów zachowuje dawne hasło.
+
 **Trzy wersje tła dla każdego znaku (decyzja właściciela)**
 - Każdy z siedmiu znaków ma trzy zatwierdzone wersje na kolorach własnej palety: główne tło, jaśniejszy kolor projektu i najjaśniejszy kolor palety. Kolory są w tokens.json (marki, tla).
 - Nowe pliki: ciemne-tlo i jasniejsze-tlo we wszystkich poziomach i układach. Plik jasne-tlo ma nowe kolory. Razem 63 pliki na markę zamiast 45.

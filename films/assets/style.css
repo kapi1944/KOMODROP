@@ -108,3 +108,11 @@ main .ster{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24
 @media(max-width:900px){.ekran{aspect-ratio:16/9}}@media(max-width:560px){#dlug{margin:0}}
 .pakiety{list-style:none;margin:0;padding:0}
 .pakiety li{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-top:2px solid var(--lin);font:700 24px/1.2 "Bricolage Grotesque",sans-serif}
+
+/* hasło z przewijanym słowem (assets/slowa.js): 2 wiersze, na telefonie najwyżej 3 */
+.haslo{font-size:clamp(21px,4.3vw,60px);line-height:1.12}
+.wers{display:block}
+.slowo{display:inline-grid;position:relative;overflow-x:visible;overflow-y:clip;white-space:nowrap;color:#D3202F;padding-bottom:.08em;margin-bottom:-.08em}
+.slowo>span{grid-area:1/1;top:0;left:0}
+@media(max-width:900px){.haslo{font-size:clamp(29px,9.3vw,60px)}}
+@media(max-width:780px){.lam{display:block}}
