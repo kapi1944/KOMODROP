@@ -111,6 +111,14 @@ main .ster{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24
 
 @media(max-width:900px){.narz{grid-template-columns:minmax(0,1fr)}.opcje{grid-template-columns:1fr 1fr;align-self:auto}.narz textarea,#wyj{min-height:0}}
 
+/* hasło z przewijanym słowem (assets/slowa.js): 2 wiersze */
+.haslo{font-size:clamp(19px,3.75vw,53px);line-height:1.12}
+.wers{display:block}
+.slowo{display:inline-grid;position:relative;overflow-x:visible;overflow-y:clip;white-space:nowrap;color:var(--acc);padding-bottom:.08em;margin-bottom:-.08em}
+.slowo>span{grid-area:1/1;top:0;left:0}
+@media(max-width:900px){.haslo{font-size:clamp(20px,7.2vw,53px)}}
+@media(max-width:780px){.lam{display:block}}
+
 /* tła sekcji */
 .band[class*=" t-"]{background:var(--bg);color:var(--ink)}
 .band.t-noc{--bg:#202327;--pow:#35393F;--lin:#605F5B;--sec:#FFF3E4;--ink:#FFF3E4;--acc:#FF8A28;--bp:#FF8A28;--bn:#202327;color-scheme:dark}

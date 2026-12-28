@@ -150,6 +150,14 @@ main .ster{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24
 #start h3{margin-top:28px}
 @media(max-width:700px){.porat{grid-template-columns:minmax(0,1fr)}.porat>div,.porat>div+div{padding:18px 0;border-left:0}.porat>div+div{border-top:2px solid var(--lin)}}
 
+/* hasło z przewijanym słowem (assets/slowa.js): 2 wiersze, na telefonie najwyżej 3 */
+.haslo{font-size:clamp(20px,3.9vw,54px);line-height:1.12}
+.wers{display:block}
+.slowo{display:inline-grid;position:relative;overflow-x:visible;overflow-y:clip;white-space:nowrap;color:var(--acc);padding-bottom:.08em;margin-bottom:-.08em}
+.slowo>span{grid-area:1/1;top:0;left:0}
+@media(max-width:900px){.haslo{font-size:clamp(29px,9.1vw,54px)}}
+@media(max-width:780px){.lam{display:block}}
+
 /* tła sekcji */
 .band[class*=" t-"]{background:var(--bg);color:var(--ink)}
 .band.t-noc{--bg:#291D41;--pow:#3F2B61;--lin:#6D5392;--sec:#C4A1FF;--ink:#F7F0FF;--acc:#C4A1FF;--bp:#C4A1FF;--bn:#291D41;color-scheme:dark}

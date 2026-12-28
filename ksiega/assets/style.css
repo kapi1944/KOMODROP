@@ -214,6 +214,15 @@ section.light .pal{background:#fff0;border:1px solid color-mix(in srgb,var(--k-t
 .site nav span{display:flex;gap:18px;opacity:.85}
 .site h4{font:700 clamp(30px,4vw,54px)/1.02 var(--font-head);margin:14px 0}
 .site h4 .acc{display:block;color:var(--k-akcent)}
+/* hasło z przewijanym słowem (assets/slowa.js): 2 wiersze, na telefonie najwyżej 3 */
+.k-STU{color:#B7CB92}.k-STO{color:#916425}.k-ACA{color:#9ED4FF}.k-FIL{color:#D3202F}.k-COD{color:#FF8A28}.k-WEB{color:#C4A1FF}.oko-z{color:#E8B84A;font-weight:inherit}
+.hero .haslo{font-size:clamp(20px,4vw,52px);line-height:1.12}
+.site .haslo{font-size:clamp(22px,3.3vw,44px);line-height:1.12}
+.wers{display:block}
+.slowo{display:inline-grid;position:relative;overflow-x:visible;overflow-y:clip;white-space:nowrap;color:#E8B84A;padding-bottom:.08em;margin-bottom:-.08em}
+.slowo>span{grid-area:1/1;top:0;left:0}
+@media(max-width:860px){.hero .haslo{font-size:clamp(22px,7.4vw,52px)}}
+@media(max-width:620px){.site{grid-template-columns:minmax(0,1fr);padding-inline:22px}.site .haslo{font-size:6.2vw}}
 .card90{aspect-ratio:90/50;border-radius:10px;padding:5%;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 18px 40px #0006}
 .card90 img{width:auto}
 .post{aspect-ratio:1080/1350;border-radius:14px;overflow:hidden;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:7%}
@@ -271,3 +280,4 @@ dialog button.x{position:absolute;right:14px;top:12px;background:var(--k-powierz
 
 @media print{.top,.skip,.theme{display:none}section.ch{break-before:page;padding:24px 0}}
 @media (max-width:620px){.top .theme{display:none}.top .brand .mono{display:none}.hero{min-height:0}}
+.haslo-st{font:700 clamp(26px,5vw,60px)/1.12 var(--font-head);letter-spacing:-.02em;background:#0B1208;color:#F2EFE4;padding:clamp(24px,4vw,48px);margin:0 0 32px}

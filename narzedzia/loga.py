@@ -11,6 +11,7 @@ Co odświeża:
   1. znaki wpisane w index.html i ksiega/index.html (elementy z atrybutem data-znak),
   2. kopie w <projekt>/assets/znaki i znak w store/assets/wzory.js oraz
      skrypt mrugania assets/oko.js w <projekt>/assets i ksiega/assets,
+     skrypt przewijanych haseł assets/slowa.js tam, gdzie strona go używa,
   3. obrazki podglądu linku assets/og i ich kopie w projektach,
   4. adresy obrazków i znaków (?v=...), żeby telefony i komunikatory nie pokazywały starych wersji,
   5. znaki, wzory i tokens.json w ZIP-ie ze źródłami księgi.
@@ -135,6 +136,8 @@ def kopie():
     zapisz(f, s)
     for kat in (*KATALOGI.values(), 'ksiega'):
         zapisz(REPO / kat / 'assets/oko.js', (REPO / 'assets/oko.js').read_bytes())
+        if (REPO / kat / 'assets/slowa.js').exists():
+            zapisz(REPO / kat / 'assets/slowa.js', (REPO / 'assets/slowa.js').read_bytes())
 
 
 # ───────── 3. obrazki podglądu linku (układ i kolory zatwierdzone 21–25.12.2026) ─────────
@@ -143,6 +146,10 @@ def og_html(b, tok, tresci):
     adres = 'komodrop.pl' if b == 'KMD' else f'{KATALOGI[b]}.komodrop.pl'
     haslo = tresci['marka']['haslo'] if b == 'KMD' else tresci['galezie'][b]['zakres']
     haslo = re.sub(r'(?<=\s)([aiouwzAIOUWZ])\s', r'\1&nbsp;', html.escape(haslo))
+    rozmiar = 56
+    if b == 'KMD':   # pytanie i odpowiedź w osobnych wierszach, „oko” w złocie oka warana
+        rozmiar = 52
+        haslo = haslo.replace('? ', '?<br>', 1).replace('oko', f'<span style="color:{k["akcent"]}">oko</span>')
     kafel = k[{'STU': 'tlo', 'FIL': 'tlo', 'STO': 'akcent', 'ACA': 'akcent'}.get(b, 'powierzchnia')]
     kreska = k[{'STU': 'tekst', 'FIL': 'drugiAkcent'}.get(b, 'akcent')]
     margines = {'ACA': 12, 'STU': 20}.get(b, 44)
@@ -168,7 +175,7 @@ body{{width:1200px;height:630px;overflow:hidden;background:{k['tlo']};color:{k['
 <div style="position:absolute;left:100px;top:135px;width:360px;height:360px;border-radius:54px;background:{kafel};padding:{margines}px">{sygnet}</div>
 <div style="position:absolute;left:615px;top:62px;width:545px;height:506px;display:flex;flex-direction:column;justify-content:space-between">
 <div style="width:470px">{plik_znaku(f'{b}-L-poziome-podstawowy').read_text('utf-8')}</div>
-<div style="font:700 56px/1.05 B;letter-spacing:-.01em">{haslo}</div>
+<div style="font:700 {rozmiar}px/1.05 B;letter-spacing:-.01em">{haslo}</div>
 <div style="display:flex;align-items:center;gap:16px;font:400 32px/1 M;letter-spacing:.01em"><span style="width:34px;height:5px;border-radius:3px;background:{kreska}"></span>{adres}</div></div></body></html>'''
 
 
