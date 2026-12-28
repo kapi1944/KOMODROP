@@ -2,6 +2,9 @@
 
 ## Wydanie 2027.7 · 27 grudnia 2026
 
+**Katalog wzorów: opisy w kolorach projektów (decyzja właściciela, 28 grudnia)**
+- Pole z opisem pod wzorem i okno powiększenia mają kolory palety swojego projektu: Komodrop #24361A, Studio #B7CB92, Store #4D2A0E, Academy #142D50, Films #6A040F, Code #35393F, Webs #3F2B61. Przełącznik kolorów strony ich nie zmienia.
+
 **Hero Studia na kolorze Las nocą i hasła projektów (decyzja właściciela, 28 grudnia)**
 - Pierwszy ekran Studia, na stronie i w makiecie w rozdziale 09, ma tło #090E01, tekst #E9F0D7, akcent i główny przycisk #E0C16C. W makiecie leży na nim znak w wersji ciemne-tlo. Tłem marki Studio pozostaje szałwia.
 - Hasła z przewijanym słowem (tresci.json → galezie → haslo i hasloSlowa): Studio „Niech Twój wokal nabierze nowego wymiaru.”, Webs „Twoja firma zasługuje na dobrą stronę.”, Academy „Twój pierwszy utwór. Krok po kroku.”, Code „Masz ważniejsze zajęcia niż przepisywanie.”, Store „Zaprojektowane tak, że aż chce się mieć.”, Films „Chwila minie. Film zostanie.” (zmieniają się oba słowa naraz)
